@@ -1,0 +1,20 @@
+n M b d N 27581697567 9193899188 4350502273 4843396915 17894903735
+7 k 12 top (5, 3, 6) exact denominator exponent 27581697591
+11 k 9 top (3, 6, 1) exact denominator exponent 17402009108
+13 k 9 top (6, 2, 5) exact denominator exponent 8701004565
+n M b d N 27584111754 9194703917 4350506230 4844197687 17895716378
+7 k 12 top (4, 1, 2) exact denominator exponent 27584111778
+11 k 9 top (3, 6, 1) exact denominator exponent 17402024936
+13 k 9 top (9, 3, 1) exact denominator exponent 8701012479
+n M b d N 27584518245 9194839414 4349081184 4845758230 17893001783
+7 k 12 top (6, 5, 3) exact denominator exponent 27584518269
+11 k 9 top (1, 2, 4) exact denominator exponent 17396324752
+13 k 9 top (1, 9, 3) exact denominator exponent 8698162387
+BIG PASS
+direct 7 114 241 352 [1, 2, 4] model (6, 5, 3)
+direct 11 35 74 121 [4, 3, 5] model (4, 3, 5)
+direct 13 44 93 352 [11, 8, 7] model (6, 2, 5)
+direct 13 44 93 144 [9, 3, 1] model (6, 2, 5)
+direct 5 123 260 2601 [4, 1, 4] model (3, 2, 3)
+direct 17 44 93 2601 [3, 10, 5] model (11, 14, 7)
+SMALL PASS

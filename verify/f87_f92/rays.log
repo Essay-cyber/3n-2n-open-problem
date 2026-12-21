@@ -1,0 +1,6 @@
+prime 11 terms (r, coeff) [(51, 3)] J(1),J(9) 3 5
+prime 7 terms (r, coeff) [(38, 1), (381, 3)] J(1),J(9) 5 3
+Taylor modulo 11 9 binomial modulo 7 5
+first admissible exponent 1 M,b 814 385 D_C valuations [769, 769, 771, 1538, 771]
+first admissible exponent 2 M,b 33564 15875 D_C valuations [63502, 100695, 63498, 33565, 0]
+RAYS PASS

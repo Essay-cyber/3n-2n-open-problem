@@ -1,0 +1,5 @@
+n, H0, H+, floor(1000000 V*) 39 156978 78489 2331439
+n, H0, H+, floor(1000000 V*) 63 1356617970 11796678 459786
+nested chains, pivots, squarefree chains, unequal profiles: 216 1188 108 86
+coprime triples, integral models: 2027 4054
+EXACT CHECKS PASS

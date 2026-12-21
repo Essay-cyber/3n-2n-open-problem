@@ -1,0 +1,16 @@
+row 4 225 69 35 39 log2floor D E E0 hc H 2152 2561 2504 0 56 v2 v3 450 434 raw P Q R -798 -494 -190 K threshold norm 64 1504 1440
+factored 225 exponents 606 369 82 81 138 remaining numerator 1
+row 4 282 87 44 49 log2floor D E E0 hc H 2703 3237 3189 0 47 v2 v3 559 548 raw P Q R -1003 -621 -239 K threshold norm 53 1907 1853
+prime 2 vD 755 vE0 756 vH 13
+prime 3 vD 460 vE0 461 vH 7
+prime 5 vD 99 vE0 103 vH 2
+prime 7 vD 99 vE0 102 vH 1
+prime 17 vD 174 vE0 176 vH 0
+factored 282 exponents 756 461 103 102 176 remaining numerator 1
+row 4 447 139 70 78 log2floor D E E0 hc H 4296 5143 5079 0 64 v2 v3 894 872 raw P Q R -1595 -987 -379 K threshold norm 75 3022 2947
+factored 447 exponents 1201 736 161 160 280 remaining numerator 1
+row 4 561 175 88 98 log2floor D E E0 hc H 5398 6443 6378 0 64 v2 v3 1122 1093 raw P Q R -2005 -1241 -476 K threshold norm 70 3775 3704
+factored 561 exponents 1510 922 200 201 354 remaining numerator 1
+row 4 669 209 105 117 log2floor D E E0 hc H 6441 7693 7606 0 87 v2 v3 1338 1306 raw P Q R -2391 -1480 -568 K threshold norm 95 4508 4413
+factored 669 exponents 1793 1103 239 238 421 remaining numerator 1
+HEIGHT PASS

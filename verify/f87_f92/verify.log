@@ -1,0 +1,9 @@
+Bernstein coefficients, min 225 85088951/1600
+TP2 PASS
+Bernstein coefficients, min 225 8888841/200
+TP2 PASS
+product 6 1 4368/4465
+product 5 1 65/66
+product 6 9 728/893
+product 5 9 105/121
+independent comparison: 77 polynomials, 231 integrals, 308 evaluations PASS

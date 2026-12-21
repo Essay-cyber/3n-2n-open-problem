@@ -1,0 +1,14 @@
+n, sampled j, switches in sampled prefix 318 36 15
+n, sampled j, switches in sampled prefix 570 61 18
+n, sampled j, switches in sampled prefix 834 82 26
+n, sampled j, switches in sampled prefix 1887 12 4
+n, sampled j, switches in sampled prefix 3003 14 7
+n, sampled j, switches in sampled prefix 6003 14 7
+Gauss/determinant tests, CF yes/no 876 19 57
+outside angle bound, check exact shortest length only 834 84
+outside angle bound, check exact shortest length only 3003 313
+outside angle bound, check exact shortest length only 3003 306
+angle tested yes/no, excluded layers, shortest tests 24 36 3 75
+CF branches {'edge': 265, 'in': 6095, 'out': 1800}
+chains: shifted indices, independent prime-power decisions 30979 4142380
+ALL EXACT AUDITS PASS

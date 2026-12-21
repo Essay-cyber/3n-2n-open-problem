@@ -1,0 +1,33 @@
+tests, ordered, sym-strict, ordered-strict 264 192 40 18
+sample (5, 2, 2, 1, 3, 2, [84, 14, 1], 5488, 2744, 2744)
+sample (5, 2, 2, 1, 3, 9, [84, 14, 1], 5488, 2744, 2744)
+sample (6, 2, 2, 1, 3, 2, [420, 6, 1], 432, 216, 216)
+sample (6, 2, 2, 1, 3, 9, [420, 6, 1], 432, 216, 216)
+HULL PASS
+root 39 floor(1e9*z/q) 863218939 floor(1e9*W/q^2) 1000000000
+root 63 floor(1e9*z/q) 1739319728 floor(1e9*W/q^2) 5050466235
+cases, equal corner cost, strict example 1728 1548 (0, 0, 1, 4, 540, 1080)
+CORNERS PASS
+rank, Laurent, tangent, radial 150 750 2250 2700
+POLE PASS
+product 1 4368/4465 4368/4465
+product 9 728/893 728/893
+product 81 128/2585 27104/504545
+J,B,D,n 2 1 2 12 max coefficient bits 105 floor log2 norm 90
+J,B,D,n 10 5 7 39 max coefficient bits 402 floor log2 norm 322
+J,B,D,n 16 8 12 63 max coefficient bits 672 floor log2 norm 546
+J,B,D,n 32 16 18 105 max coefficient bits 1203 floor log2 norm 992
+J,B,D,n 94 47 53 303 max coefficient bits 3554 floor log2 norm 2947
+CROSS PASS
+a, factor, floor(loss*1e6) 6 1 941842
+a, factor, floor(loss*1e6) 32 25 878088
+a, factor, floor(loss*1e6) 40 25 320635
+determinants and Taylor solutions, comparison points 1152 3600
+TAYLOR PASS
+a,b,d 35 18 20 p,q,r bits 1259 1415 1571
+n,v2,v3,floor log2 norm 117 234 220 1124
+a,b,d 87 44 49 p,q,r bits 3090 3471 3853
+n,v2,v3,floor log2 norm 282 560 550 2750
+n,v2,v3,floor log2 norm 283 561 550 2750
+n,v2,v3,floor log2 norm 284 562 550 2751
+ENDPOINT PASS

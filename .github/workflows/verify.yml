@@ -1,0 +1,41 @@
+name: Offline Exact Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Verification mode (fast or all)"
+        required: false
+        default: "fast"
+        type: choice
+        options:
+          - fast
+          - all
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run exact offline verification suite
+        run: |
+          MODE="${{ github.event.inputs.mode || 'fast' }}"
+          python run_all_checks.py --"${MODE}"

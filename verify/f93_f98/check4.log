@@ -1,0 +1,4 @@
+common product 9 256/289
+common product 81 64/289
+bounds PASS
+exact polynomials and integrals 24 72 PASS

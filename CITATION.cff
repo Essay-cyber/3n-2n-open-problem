@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference these theorems, obstructions, or verification certificates, please cite this repository."
+type: software
+title: "Waring's Floor Problem via Arithmetic Tensor Geometry (F1–F104)"
+authors:
+  - alias: "Essay-cyber"
+repository-code: "https://github.com/Essay-cyber/3n-2n-open-problem"
+license: MIT
+date-released: 2026-12-21
+version: "1.0.0"
+keywords:
+  - waring-problem
+  - diophantine-approximation
+  - arithmetic-tensor-geometry
+  - hypergeometric-integrals
+  - continued-fractions
+  - p-adic-valuations
+  - exact-arithmetic
