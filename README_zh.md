@@ -1,4 +1,6 @@
-# 华林取整问题的算术张量几何研究（F1–F104）
+# 华林取整问题的算术张量几何研究（F1–F129）
+
+> **2026-12-24 更新：** [F105–F129 研究稿件与复算资料总索引](overview/F105_F129_INDEX.md)（含恢复的 F121/v37）。下方 F1–F104 总览和 CI 为历史首发版本；后续成果以各稿条件、依赖及复算说明为准。原猜想仍未解决。
 
 [![Verification](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml/badge.svg)](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -18,7 +20,7 @@
 >
 > - 本仓库**不宣称证明了原猜想**，也**未提高** $\|(3/2)^n\|$ 的无条件有效距离底数（仍未突破经典一维超几何极限 $\approx 0.58077$）。
 > - 本仓库公开发布 F1–F104 全部阶段性研究成果，均为**严格的无条件结构定理、障碍/不可能性定理、反例必要条件与可独立离线复算的精确整数证书**。
-> - 所有核心复算程序**零第三方依赖**（仅使用 Python 3.10+ 标准库与 Node.js `BigInt`），全程采用**精确整数、有理数及向外舍入的区间算术**，不依赖浮点数近似。
+> - 原 F1–F104 版核心复算程序**零第三方依赖**（仅使用 Python 3.10+ 标准库与 Node.js `BigInt`），全程采用**精确整数、有理数及向外舍入的区间算术**，不依赖浮点数近似。
 
 ---
 

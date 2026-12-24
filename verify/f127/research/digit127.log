@@ -1,0 +1,4 @@
+original n range 200 2000 count 1801 hits 0
+modified direct CF checks 3602 reconstructions 1801
+m=floor(n/10) width bits, n=200,500,1000,1500,2000 1 1 6 14 25
+F127 digit tests PASS

@@ -1,0 +1,7 @@
+toy 1 12 4/3 8/105
+toy 2 72 8/9 16/315
+toy 3 432 16/27 -598/945
+toy 4 2592 32/81 -251/2835
+toy non-contiguous capture [True, True, False, True, False]
+{'in-interval evaluations': 9, 'transport c=1': 220, 'transports': 657, 'CF cutoffs': 58820, 'scaled fractions': 11764, 'is convergent': 6118, 'not a convergent': 5646, 'independent matrix shifts': 108, 'local equivalences': 987}
+F112 AUDIT PASS

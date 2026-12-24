@@ -1,0 +1,37 @@
+F126 aligned sample cuts
+1920 1 47 15 94 18
+2304 1 55 14 107 18
+2688 1 63 17 129 18
+3072 1 70 29 152 18
+3840 1 86 11 188 18
+4608 1 100 24 224 18
+5376 1 112 59 262 18
+6144 1 130 26 299 18
+6912 matched
+7680 1 157 45 377 18
+8448 1 169 78 416 18
+9216 1 184 61 455 18
+10752 1 206 123 535 18
+12288 matched
+15360 1 288 121 757 18
+18432 1 341 117 912 18
+samples {'ok': 14, 'matched': 2} CF checks in completed samples 252
+extended small sample cuts
+1920 jump
+2304 jump
+2688 jump
+3072 jump
+3840 jump
+4608 jump
+5376 jump
+6144 jump
+6912 matched
+7680 jump
+8448 jump
+9216 jump
+10752 4 200 123 536 72
+12288 matched
+15360 4 285 121 757 72
+18432 4 338 117 912 72
+samples {'jump': 11, 'matched': 2, 'ok': 3} CF checks in completed samples 216
+F127 models PASS

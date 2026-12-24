@@ -1,0 +1,5 @@
+actual matrices 415 Vall>1 154
+nonintegral test inputs with central 10 361
+actual interval 1000 12000 odd 5441 T=1 5174 hits 275 per tag [42, 45, 40, 97, 51]
+repeat checks 39 max T,n (1005083, 11761) T^50 >= 3^n 0
+F123 experiments PASS

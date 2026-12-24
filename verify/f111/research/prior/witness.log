@@ -1,0 +1,6 @@
+225 positive, integral, norm < 1; floor(log2 norm) = -40
+282 positive, integral, norm < 1; floor(log2 norm) = -48
+447 positive, integral, norm < 1; floor(log2 norm) = -77
+561 positive, integral, norm < 1; floor(log2 norm) = -92
+669 positive, integral, norm < 1; floor(log2 norm) = -121
+F109 INDEPENDENT BETA CHECK PASS

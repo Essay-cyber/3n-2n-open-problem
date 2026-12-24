@@ -1,0 +1,9 @@
+2,3 combined lower in units of 1e-12 529675573002 529675573003
+2,3 combined upper in units of 1e-12 529675650199 529675650200
+alternate R rate lower in units of 1e-12 83145468616 83145468617
+alternate R rate upper in units of 1e-12 83145543348 83145543349
+small family free rate lower in units of 1e-12 91452951 91452952
+wide model minus log step / n lower in units of 1e-12 64247719452 64247719453
+chi 9/100 in units of 1e-12 -34603954999 -34603954998
+chi 1/10 in units of 1e-12 15199397146 15199397147
+F127 rational inequalities PASS

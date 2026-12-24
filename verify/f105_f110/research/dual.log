@@ -1,0 +1,13 @@
+225 70 log tau -13 log m+ -40 log inverse -39 rank 2 box 0 0 1
+282 87 log tau -7 log m+ -44 log inverse -43 rank 2 box 0 0 1
+447 140 log tau -10 log m+ -70 log inverse -68 rank 2 box 0 0 1
+561 175 log tau -13 log m+ -88 log inverse -86 rank 2 box 0 0 1
+669 210 log tau -28 log m+ -112 log inverse -111 rank 2 box 0 0 1
+225 62 log tau -13 log m+ -41 log inverse -40 rank 2 box 1 0 1
+282 77 log tau -22 log m+ -55 log inverse -53 rank 2 box 0 1 0
+447 124 log tau -26 log m+ -79 log inverse -79 rank 2 box 0 0 1
+561 155 log tau -35 log m+ -102 log inverse -100 rank 2 box 0 0 1
+669 186 log tau -45 log m+ -122 log inverse -122 rank 2 box 0 0 1
+inverse < 1 in 10 of 10
+boundary exact minimum 2501/2500 witness (40001, -600, 9)
+DUAL PASS

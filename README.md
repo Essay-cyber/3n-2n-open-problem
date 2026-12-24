@@ -1,4 +1,6 @@
-# Waring's Floor Problem via Arithmetic Tensor Geometry (F1–F104)
+# Waring's Floor Problem via Arithmetic Tensor Geometry (F1–F129)
+
+> **Update (2026-12-24):** [F105–F129 research manuscripts and verification archive](overview/F105_F129_INDEX.md) are now available, including the recovered F121/v37. The existing F1–F104 overview and CI below describe the original release; later stages have their own conditions and dependencies. The conjecture remains open.
 
 [![Verification](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml/badge.svg)](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -18,7 +20,7 @@
 >
 > - This repository **does NOT claim a proof** of the conjecture and **does NOT improve** the unconditional effective distance base for $\|(3/2)^n\|$ beyond the classical single-variable hypergeometric barrier ($\approx 0.58077$).
 > - Every theorem (F1–F104) is a **rigorous structural result, obstruction/impossibility theorem, necessary condition on hypothetical counterexamples, or exact integer certificate**.
-> - All verification scripts use **zero third-party libraries** (Python 3.10+ standard library and Node.js `BigInt` only) and rely exclusively on **exact integer arithmetic, exact rationals, and outward-rounded rational interval arithmetic** — no floating-point trust.
+> - The original F1–F104 verification scripts use **zero third-party libraries** (Python 3.10+ standard library and Node.js `BigInt` only) and rely exclusively on **exact integer arithmetic, exact rationals, and outward-rounded rational interval arithmetic** — no floating-point trust.
 
 ---
 

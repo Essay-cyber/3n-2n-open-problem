@@ -1,0 +1,417 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,unicode-math,geometry,fancyhdr,xcolor,booktabs,graphicx,hyperref}
+\allowdisplaybreaks
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmathfont{Latin Modern Math}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.9pt
+\geometry{top=21mm,bottom=21mm,left=23mm,right=23mm,headheight=22pt,headsep=11pt,footskip=27pt}
+\definecolor{ink}{HTML}{16273B}
+\definecolor{teal}{HTML}{0C5863}
+\definecolor{muted}{HTML}{456674}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={到整数的显式距离下界}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{9.5pt}{10pt}\selectfont\color{muted}数论研究　/　有理数幂的分数部分}
+\fancyhead[R]{\sffamily\fontsize{9.5pt}{10pt}\selectfont\color{muted}2026 年 12 月 23 日}
+\fancyfoot[L]{\sffamily\fontsize{9.5pt}{10pt}\selectfont\color{muted}显式距离下界　/　独立预印本　　/　　修订稿 v39}
+\fancyfoot[R]{\sffamily\fontsize{9.5pt}{10pt}\selectfont\color{muted}\thepage\hspace{4pt}/\hspace{4pt}16}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .45pt\hfill}}
+\renewcommand{\footrulewidth}{0.3pt}
+\newcommand{\hd}[1]{{\sffamily\bfseries\fontsize{17pt}{24pt}\selectfont\color{teal}#1\par}\vspace{3pt}}
+\newcommand{\subhd}[1]{{\sffamily\bfseries\fontsize{14pt}{22pt}\selectfont\color{teal}#1\par}\vspace{2pt}}
+\newcommand{\emphb}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newbox\sheet
+\parindent=0pt
+\setlength{\emergencystretch}{2.5em}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{$(3/2)^n$ 到整数的显式距离下界}{sec1}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+{\sffamily\bfseries\color{ink}\fontsize{20pt}{30pt}\selectfont $(3/2)^n$ 到整数的显式距离下界\par}
+\emphb{奇素数整除、双位赋值与连续失败跨度}　独立预印本 v39　2026.12.23\par
+\subhd{摘要}
+令 $x_n=(3/2)^n$。对每个整数 $n\ge5$，我们得到
+\[
+\boxed{\ \|x_n\|>0.58070015^n\ }.
+\]
+设 $Y$ 为任一与 $x_n$ 相邻的整数，$a=v_2(Y)$，$b=v_3(Y)$。同时有
+\[
+\boxed{\ |Y-x_n|>0.58^n(5/3)^a(125/29)^b\ } .
+\]
+两个下界还能乘上一些由 $A=2^nY-3^n$ 决定的奇素数。具体来说，在两段指定区间中，分别收取整除 $A+3^{n-2}$ 和 $A+3^{n-4}$ 的素数。它们对两行整数评价同时贡献因子，直接提高距离下界。第 2 节给出准确的区间及量词。\par
+在华林取整问题中，若从 $n$ 到 $n+s$ 全部失败，则
+\[
+\boxed{s<0.19989978n}.
+\]
+第 8 节给出含奇素数权重的加强版。这里的 $s$ 是首末指标之差。一项孤立的失败仍然可能满足全部必要条件。本文未证明原取整恒等式对所有指标成立。\par
+\emphb{进一步的界。} 第 11–13 节研究五组混合商型。若其匹配积 $T$ 满足 $\ln T\ge.02n$，则 $|Y-x_n|>4(.58070015)^nT^{1.7}$。第 7 节和第 10 节说明有限计算的依赖。文献 [3, 4] 给出了相关的距离下界，本文不对文献最优性作判断。\par
+\vskip0pt}
+\typeout{SHEET1 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{1　两个方向和一个整数}{sec2}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{1　两个方向和一个整数}
+记 $L_n=(3/4)^n$，$Y_n=\lceil x_n\rceil$，$\delta_n=Y_n-x_n$，$\|x\|=\min_{m\in\mathbb Z}|x-m|$。用 $\log$ 表示二进制对数，$\ln$ 表示自然对数。有限小数表示确切有理数。研究的恒等式为
+\[
+\left\lfloor\frac{3^n-1}{2^n-1}\right\rfloor
+ =\left\lfloor (3/2)^n\right\rfloor,\qquad n\ge2.
+\]
+左边取整前严格大于 $x_n$，达到 $Y_n$ 当且仅当 $2^nY_n-3^n\le Y_n-1$，也即 $0<\delta_n<L_n$。称此时 $n$ 失败。向下距离再小也不会直接造成失败。例如 $x_4=81/16$，最近距离为 $1/16$，向上距离却是 $15/16$。\par
+下面允许 $Y$ 为任一相邻整数。令 $A=2^nY-3^n$，并用以下变换一起处理 $Y$ 的两个赋值
+\[
+\begin{gathered}
+ a=v_2(Y),\quad b=v_3(Y),\quad k=n-b,\quad d=a+b,\\
+ X=2^bY/3^b,\quad v_2(X)=d,\quad E=2^kX-3^k=A/3^b,\\
+ |Y-x_n|=(3/2)^b|X-x_k|,\qquad |X-x_k|<1 .
+ \end{gathered}
+\]
+对 $n\ge5$ 必有 $k\ge5$。当 $n\ge10$ 时，$Y<x_n+1<3^{n-4}$，因为 $2^{-n}+3^{-n}<3^{-4}$。更小者直接检验。对 $k\ge100$，有 $d<.6k$，因为 $2^{.6k}>x_k+1$，从 100 起两项差值严格增长。\par
+以下记 $H=2^{31}+100$，$z=.58070015$，$\eta=.00334$。第 7 节处理 $k<H$。\par
+\vskip0pt}
+\typeout{SHEET2 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{2　带整除条件的距离定理}{sec3}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{2　带整除条件的距离定理}
+定义 $P_i(l,u)$ 为以下所有素数的乘积，空积取 1。这里只计不同素数，区间用约去 3 后的指数 $k$ 定标。
+\[
+lk<p\le uk,\qquad p\ge5,\qquad p\mid A+3^{n-2i},\qquad i=1,2 .
+\]
+因 $A+3^{n-2i}=3^b(E+3^{k-2i})$，也可在约分后试除。置
+\[
+\begin{aligned}
+ P&=P_1(.326,.648)\,P_2(.218,.315),\\
+ R&=P_1(.346,.648).
+ \end{aligned}
+\]
+\emphb{定理 1。} 当 $k\ge H$，令 $t=\min(d,\lceil\eta k\rceil)$，则
+\[
+\frac{|Y-x_n|}{(3/2)^b}>
+ 4\max\left\{Pz^k(2z)^t,\ R(.58)^k(5/3)^d\right\}.
+ \tag{1}
+\]
+在 $5\le k<H$ 时去掉前面的 4 并将 $P,R$ 都换成 1，仍有同一严格不等式。\par
+\emphb{推论。} 第一项给出摘要的最近整数界。第二项利用 $(3/2)(5/3)/.58=125/29$ 得到双位赋值界。第二项对所有相邻整数成立，无需预先假设取整式失败。\par
+\emphb{两个部分如何拼接。} 在 $d/k\le\eta$ 时，$t=d$，$R\mid P$，且
+\[
+\ln(z/.58)>\eta\ln\left(\frac{5/3}{2z}\right).
+\]
+此时只需证明第一项。对其余 $d/k$，第 6 节用 45 段覆盖 $[.00334,.6]$。第一项仍保留，因其奇素数乘积可比第二项大。\par
+\vskip0pt}
+\typeout{SHEET3 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{3　相邻两行的整数式}{sec4}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{3　相邻两行的整数式}
+固定 $J,B,D\ge1$，记 $N=J+B+D$，$S=J+D$，$s_0=B+D+1$，$q=3s_0$。对 $i=0,1$，令 $l_i=J-1+i$，$K_i=(N+i)!/(l_i!B!D!)$。取
+\[
+\begin{aligned}
+ P_i^*&=K_i\int_0^1 v^{l_i}(1-v)^B(9-v)^D\,dv,\\
+ Q_i&=(-1)^D K_i\int_0^1(1+8v)^{l_i}v^B(1-v)^D\,dv,\\
+ F_i&=[x^B](1+x)^{N+i}(1+9x)^{-J-i}.
+ \end{aligned}
+\]
+把 9 换为变量 $w$ 并将 8 换为 $w-1$。由分段积分及二项展开
+\[
+\begin{aligned}
+ P_i^*(w)&=(1-w)^{s_0}Q_i(w)+w^{S+i}F_i(w),\\
+ Q_i(w)&=(-1)^D\sum_{v=0}^{l_i}
+ \binom{l_i+D-v}{D}\binom{B+v}{B}w^v .
+ \end{aligned}
+\]
+$\deg P_i^*\le D<S+i$，故前两行 $Q_i$ 的任意公共系数因子 $G$ 也整除 $P_i^*,F_i$ 的系数。比较 $P_0^* Q_1-P_1^* Q_0$ 的最高项，该多项式被 $w^S$ 整除且次数至多 $S$，故 $|F_0Q_1-9F_1Q_0|=N!/(J!B!D!)$。\par
+令 $0\le v\le d$ 为整数，$T=k+v$，$U=X/2^v$，$h_i=\min(k,2(S+i))$。以下是两个不同时为零的整数，记 $y_+=\max(0,y)$。
+\[
+Z_i=\frac{(-1)^{s_0}2^{(T-q)_+}U P_i^*
+ -2^{(q-T)_+}E Q_i}{3^{h_i}G}.
+ \tag{2}
+\]
+代入 $E=2^TU-3^k$ 后含 $UQ_i$ 的项抵消，余项有 $3^{h_i}G$ 因子。上面的行列式排除了同时为零。\par
+\vskip0pt}
+\typeout{SHEET4 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{4　两种不同的素数贡献}{sec5}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{4　两种不同的素数贡献}
+对素数幂 $x=p^\nu$，记
+\[
+C(x)=\lfloor N/x\rfloor-\lfloor J/x\rfloor
+ -\lfloor B/x\rfloor-\lfloor D/x\rfloor .
+\]
+\emphb{双进位。} 当 $C(x)=2$，三个余数之和至少为 $2x$。在第 3 节的二项式乘积中，把 $J$ 减去 $1-i$ 再拆成 $v$ 和 $l_i-v$。若两处都无进位，原余数和至多为 $2(x-1)+1$，矛盾。故每个这样的层都可向 $G$ 贡献一个 $p$。同一底素数按层累计。\par
+\emphb{单进位。} 现在取 $p\ge5$，$p^2>N+1$。设三个分量整商为 $(j,u,w)$，总商 $h=j+u+w+1$。令
+\[
+f(v)=v^j(1-v)^u(9-v)^w,\quad
+ \alpha=\int_0^9 f(v)\,dv,\qquad \beta=\int_0^1 f(v)\,dv .
+\]
+$G$ 只收双进位，所以 $p\nmid G$。第 $i$ 行的 $K_i$ 恰有一阶或两阶 $p$ 因子，两阶的行模 $p$ 为零。一阶时 $l_i,N+i$ 的整商为 $j,h$。模 $p$ 把原被积式写成 $R_i(v)f(v^p)$，余数多项式的次数介于 $p-1$ 与 $2p-2$ 之间。在乘 $p$ 后的积分中只保留次数为 $mp-1$ 的项，均取自 $[v^{p-1}]R_i$。故两段积分模 $p$ 共用一个比例因子。\par
+由 $9^{S+i}F_i$ 等于从 0 到 9 的带系数积分，式 (2) 在模 $p$ 下为某个常数乘 $\alpha E+\beta3^k$。当三商为 $(0,0,0)$ 或 $(1,0,0)$，分别有 $\beta/\alpha=1/9,1/81$。因此相应的 $P_i(l,u)$ 整除两行 $Z_i$。这一步用的是实际整数 $E$，没有把这些素数预先纳入 $G$。\par
+\vskip0pt}
+\typeout{SHEET5 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{5　统一的实数估计}{sec6}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{5　统一的实数估计}
+取尺度 $m\ge H$，$\lambda=(j,u,1-u)$，$W=cm/3$，$r=1+j$，$(J,B,D)=\lfloor W\lambda\rfloor$。令 $\mathcal E=r\ln r-\sum \lambda_i\ln\lambda_i$，并记
+\[
+\begin{aligned}
+ \mathcal P&=\mathcal E+\max_{0<x<1}
+ \{j\ln x+u\ln(1-x)+(1-u)\ln(9-x)\},\\
+ \mathcal Q&=\mathcal E+\max_{0<x<1}
+ \{j\ln(1+8x)+u\ln x+(1-u)\ln(1-x)\}.
+ \end{aligned}
+\]
+设 $\ln G\ge\gamma W$。写 $\alpha=2(j+1-u)c/3$，定义自然对数上界
+\[
+\begin{aligned}
+ e&=(1-\alpha)_+\ln3+(60+2\ln(2H+1))/H,\\
+ p_*&=(\mathcal P-\gamma)c/3+e,\qquad
+ q_*=(\mathcal Q-\gamma)c/3+e .
+ \end{aligned}
+\]
+先取 $m=k,\ v=d,\ \tau=T/k$。若 $|X-x_k|\le4D_0 y^k$，其中 $D_0$ 是第 4 节单进位给出的公因子，式 (2) 两项各取绝对值乘 $2/D_0$，再取自然对数除以 $k$，分别不超过
+\[
+\begin{aligned}
+ p_*-\min(c,\tau)\ln2+\ln8/H,\\
+ q_*+(c-\tau)_+\ln2-\ln(1.5/y)+\ln8/H.
+ \end{aligned}\tag{3}
+\]
+第一项还可再减 $\ln D_0/k$。若二者都小于零，两行都必须为零，矛盾。\par
+推导用 $U<2\cdot3^k/2^T$，$|q-ck|\le3$ 与 $h_i\ge k\min(1,\alpha)-4$。积分绝对值由熵界和峰值分别控制在 $(N+1)20^4$ 乘 $e^{W\mathcal P},e^{W\mathcal Q}$ 以内。取整前后峰位均在 $[.05,.95]$，至多补回四次降幂。程序逐组核对导数的端点符号。\par
+\vskip0pt}
+\typeout{SHEET6 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{6　尺度平移与 45 段覆盖}{sec7}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{6　尺度平移与 45 段覆盖}
+\emphb{第一项。} 取 $v=t,\ m=T=k+t$，并取下表的距离行。此时 $\alpha(1+\eta+1/H)<1$，故 $h_i=2(S+i)$。把 $k$ 换成 $T$ 计算分母下界不损失 3 的幂。若第一项不成立，则
+\[
+U<2\cdot3^T/2^T,\qquad |E|\le4P(2z)^T.
+\]
+第 5 节估计可直接按 $m=T$、$\tau=1$、$y=z$ 使用。第 4 节的两组三商对 $P$ 的两个区间分别成立。两式的自然对数余量都大于 $7.69\cdot10^{-9}$。\par
+{\sffamily\fontsize{10.9pt}{15pt}\selectfont\renewcommand{\arraystretch}{1.28}\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}\toprule
+用途 & $j$ & $u$ & $c$ & $\gamma$\\\midrule
+距离 & .945947368 & .472973684 & 1 & .234292255\\
+跨度 & .682438777 & .432334602 & 1.19990 & .203933709\\
+\bottomrule\end{tabular*}\par}
+\emphb{第二项。} 用 $v=d,m=k$。设 $r=d/k$，在每段 $[l,h]$ 取固定参数，令 $y=.58(5/3)^r$。第 5 节第一式只需检验 $r=l$。第二式是凸函数，检验两端即可。取 $D_0=R$，全部 45 段的最小余量大于 $6.83\cdot10^{-8}$。\par
+表 charts.txt 前两列除以 $10^8$，后三列除以 $10^9$，依次给出 $l,h,j,u,c$。程序还检验拼接与整商。例如设 $x=(j,u,1-u)c/3$，对 $R$ 的区间，三分量皆小于 $.346$，且 $.648+6/H<\sum x_i<.692-6/H$，三商为零，总商为 1。\par
+\emphb{小赋值衔接。} 当 $r\le.00334$，第 2 节两项的对数比较在最不利的右端仍有超过 $2.18\cdot10^{-8}$ 的余量。\par
+\vskip0pt}
+\typeout{SHEET7 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{7　无限区间与有限计算}{sec8}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{7　无限区间与有限计算}
+写 $\psi(x)=\sum_{p^a\le x}\ln p$，$\vartheta(x)=\sum_{p\le x}\ln p$。对 $1423\le a<b$，由文献 [1, 2]可取
+\[
+\begin{aligned}
+ |\psi(b)-b|&\le\max(.94\sqrt b,2\cdot10^{-8}b),\\
+ \vartheta(b)-\vartheta(a)&\ge b-a-\max(1.95\sqrt b,4\cdot10^{-8}b).
+ \end{aligned}
+\]
+\emphb{45 段的公因子。} 设 $r=\sum\lambda_i$，对 $2\le h\le750$ 取 $f_i=\lfloor h\lambda_i/r\rfloor$，保留 $\sum f_i=h-2$。置 $l=\max_i\lambda_i/(1+f_i)$，$u=r/h$。在 $(lW,uW-3/h]$ 中的素数都双进位。因 $l\ge r/(h+1)$，各段不交。故可将以下各项相加作 $\gamma$，程序逐项保守舍入。
+\[
+\left[u-l-\frac{9}{cHh}-\max\left(1.95\sqrt{\frac{3u}{cH}},4\cdot10^{-8}u\right)\right]_+ .
+\]
+\emphb{两组更精细的公因子。} 第 6 节表中两行采用第 7.1 节的分块证书，截到 5500 并计入素数幂。小端点用分段筛所得对数权重下界，大端点用 $\psi$ 估计。距离行覆盖全部 $W\ge715\,827\,916$，跨度行覆盖全部 $W\ge858\,921\,916$。下一页给出分块复算方法。\par
+\emphb{小指标。} $5\le k<100$ 直接用整数和有理数比较。$100\le k<H$ 时，归档 F119 的 32 块扫描给出双侧下界 $(5\,528\,886-2048)2^{-52}$。因 $d<.6k$，式 (1) 中去掉两个素数积后的右端不超过 $4(.79)^k$，已低于该下界。定理 1 得证。\par
+\vskip0pt}
+\typeout{SHEET8 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{7.1　怎样复核两组素数幂证书}{sec9}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{7.1　怎样复核两组素数幂证书}
+把上页的 $\vartheta$ 换成 $\psi$，向右端扣除 $3/(hW_0)$，其中 $W_0=\lfloor cH/3\rfloor$。下端点向上、上端点向下取整到 $2^{-48}$ 网格，记为 $l,u$。对连续的实区间 $W\in[A,B]$ 分两种情形。\par
+{\hangindent=16pt\hangafter=1\makebox[16pt][l]{\color{teal}$\bullet$}若 $\lfloor uA\rfloor\le2^{31}$，只计 $\lfloor lB\rfloor<p^a\le\lfloor uA\rfloor$。先为每个 $p$ 存一个相同的下舍入权重，前缀相减前让区间两端都向内缩。这样不会因减去另一个下界而高估。\par}
+{\hangindent=16pt\hangafter=1\makebox[16pt][l]{\color{teal}$\bullet$}对其余区间，每段贡献至少为 $(u-l-4\cdot10^{-8}u)A-1.88\sqrt{uA}$。若此值为正，原下界随 $W\ge A$ 递增。若为负，可直接用零。\par}
+每一块的总下界须超过 $\lceil2^{48}\gamma\rceil B/2^{48}$，否则缩短区间重算。全部切换为解析段后，单位尺度的误差随 $W$ 下降。\par
+{\sffamily\fontsize{10.9pt}{15pt}\selectfont\renewcommand{\arraystretch}{1.28}\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}\toprule
+项目 & 距离行 & 跨度行\\\midrule
+保留区间 & 2752 & 2747\\
+主算有限块 & 987956 & 255338\\
+全部改用解析估计的 $W$ 起点 & 6069658718955 & 7020593769868\\
+\bottomrule\end{tabular*}\par}
+\emphb{窗口误差。} F119 将长度 $2h$ 的父窗口下传时多保留 $1+\lceil117h/200\rceil$ 位。右支再乘 $(3/2)^h$。因 $3^{200}<2^{317}$，两支继承的误差至多减半，再向下取整，累计误差小于 2 个末位单位。叶长 16，每步误差递推 $e'\le1.5e+.5$，故总误差小于 $3(3/2)^{15}<2048$。窗口低 52 位同时检查两端。\par
+\vskip0pt}
+\typeout{SHEET9 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{8　连续失败的带权跨度}{sec10}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{8　连续失败的带权跨度}
+\emphb{定理 2。} 若 $n,n+1,\ldots,n+s$ 全部失败，令 $A=2^nY_n-3^n$。本节直接按 $n$ 定标，不先除去 3 的幂。定义
+\[
+\begin{aligned}
+ B_n={}&\prod_{\substack{.337n<p\le.672n\\p\mid A+3^{n-2}}}p
+ \ \cdot\!
+ \prod_{\substack{.228n<p\le.272n\\p\mid A+3^{n-4}}}p .
+ \end{aligned}
+\]
+两个乘积只取素数。则
+\[
+\boxed{\quad s+\tfrac12\log B_n<.19989978\,n.\quad}\tag{4}
+\]
+\emphb{证明。} 第 7 节扫描及小指标整数商保证 $n\ge H$。相邻失败时 $2Y_{i+1}-3Y_i$ 是绝对值小于 1 的整数，故 $a=v_2(Y_n)\ge s$ 且 $\delta_n<2^{-s}L_n$。\par
+取第 6 节的跨度行，第 3 节直接置 $k=n,X=Y_n,v=a$。两段整商分别为 $(0,0,0)$ 和 $(1,0,0)$，总商分别为 1 和 2。故 $B_n$ 整除两行。写 $r=s/n,\ \rho=.19990,\ \beta=\ln B_n/n$。代入 $y=.75\cdot2^{-r}$，因误差中没有 $B_n$ 因子，式 (3) 的两项都可以再减 $\beta$。\par
+用 $\tau\ge1+r$，两个上界均至多为
+\[
+\max(p_*,q_*)-c\ln2+2(\rho-r)_+\ln2-\beta+\ln8/H.
+\]
+若式 (4) 失效，最后三个修正项之和至多 $2(\rho-.19989978)\ln2+\ln8/H$。定向复算给出总体上界小于 $-1.41\cdot10^{-8}$，强迫两行都为零，矛盾。\par
+\vskip0pt}
+\typeout{SHEET10 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{9　奇数端点与归一化误差}{sec11}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{9　奇数端点与归一化误差}
+对 $m\ge3$ 且 $Y_m$ 为奇数，置 $r=v_3(Y_m)$，$n=m-r$。由 $Y_m<3^{m-1}$ 得 $n\ge2$。对 $0\le j\le r$ 有
+\[
+Y_{m-j}=(2/3)^jY_m,\qquad
+ \delta_{m-j}/L_{m-j}=2^{-j}\delta_m/L_m .
+\]
+这是因为右侧回推得到整数，且与 $x_{m-j}$ 的差在 $(0,1)$ 内。该端点对应的失败指标恰为 $[m-r,m-j_0]$ 中的整数，其中 $j_0=\max(0,1+\lfloor\log(\delta_m/L_m)\rfloor)$。若 $j_0>r$，区间为空。\par
+反过来，若 $n$ 失败，取 $a=v_2(Y_n)$。因 $n\ge H$，有 $a<.6n$，故 $(3/2)^a\delta_n<(3/2)^{.6n}L_n<1$。于是 $m=n+a$ 的上取整正是 $3^aY_n/2^a$，为奇数。其加权门槛失效。相邻失败必共享端点，所以非空区间恰给出全部极大失败簇。这也证明原命题等价于每个奇数端点都满足 $\delta_m\ge2^rL_m$。\par
+\emphb{代入新界。} 若端点对应非空簇，定理 1 用于簇首 $n=m-r$，此时 $3\nmid Y_n$ 且 $v_2(Y_n)=r$。令 $t=\min(r,\lceil.00334n\rceil)$，则
+\[
+\frac{\delta_m}{2^rL_m}>
+ 4\max\left\{P(z/.75)^n(2z)^t,\
+ R(.58/.75)^n(5/3)^r\right\}.
+\]
+右边的素数积在簇首计算。当这些积都等于 1 且 $r=0$ 时，下界仍随 $n$ 衰减。若端点本身也失败，才可以在式 (4) 里直接取 $s=r$。\par
+\vskip0pt}
+\typeout{SHEET11 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{10　实数证书与计算依赖}{sec12}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{13.00pt}{23.40pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{10　实数证书与计算依赖}
+\emphb{复算次序。} 所用程序随本文的计算补充材料提供。主程序 verify121.py 仅使用 Python 标准库。它核对旧档散列和 32 块扫描记录，验证小指标、两组精细参数的实数余量、整商、45 段新参数及全部拼接。structure121.py 另以直接计算的整数行检验两类奇素数的共同零点。\par
+在 $\mathcal P,\mathcal Q$ 中令 $V=10j+8u+1,\ W'=8j+8u-1$。两个严格凹函数的峰位分别为
+\[
+\frac{18j}{V+\sqrt{V^2-36jr}},\qquad
+ \frac{W'+\sqrt{W'^2+32ur}}{16r}.
+\]
+平方根由整数平方根在 $2^{-64}$ 网格包围。对数先归约到 $1\le x\le2$，令 $t=(x-1)/(x+1)$，取 $2\sum_{i=0}^{25}t^{2i+1}/(2i+1)$，余项在 0 与 $2t^{53}/(53(1-t^2))$ 之间。第 7 节的 $\gamma$ 用 $10^{-15}$ 网格下舍入，误差项向上舍入。\par
+\emphb{历史计算。} F120 原档含 sieve120.cpp、替代步长版本及 F119 原档。此次复算沿用其筛日志，另核对了归档中的两份筛记录及 32 块窗口记录。独立重做时应先复算旧档，再核对新参数。全部结论依赖所列的有限计算和文献 [1, 2] 中的显式素数估计。\par
+\emphb{查找文件。} 在 v39 的压缩包内解开 reference 目录中的 ATG\_F122\_v38.zip。进入解出的目录，运行 python verify.py 核对文件，再按以下顺序执行。程序读入相对路径，须保留目录结构。\par
+{\ttfamily\color{teal} python -B research/verify121.py\par}
+{\ttfamily\color{teal} python -B research/analytic122.py\par}
+{\ttfamily\color{teal} python -B research/local122.py\par}
+第一个程序还校验 reference 目录内的 F120 存档和其中嵌套的 F119 存档。后两个程序复算下文的分段、整商与局部判据。散列检查只能确认文件一致。独立重做长区间核验需要另行执行存档中的筛法和窗口程序。\par
+\vskip0pt}
+\typeout{SHEET12 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{11　大单进位素数的精确贡献}{sec13}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{11　大单进位素数的精确贡献}
+本节与下两节在原指标 $n\ge H$ 评价。只要 $|Y-x_n|<1$ 就可以使用。此处不先除去 $3^b$，记 $A=2^nY-3^n$，并把第 2 节的 $P$ 按 $n$ 定标，写作 $P(n)$。取第 6 节距离行的参数，$W=n/3$。\par
+记 $\mathcal D$ 为所有 $p\ge5$、$p^2>N+1$、$C(p)=1$ 且命中第 4 节条件 $\alpha A+\beta3^n\equiv0\pmod p$ 的素数积。整商及 $\alpha,\beta$ 随 $p$ 变化。每个这样的 $p$ 都与 $G$ 互素。第 3 节的行列式恰含一阶 $p$，故这是两行公因子中所有此类素数的精确贡献。代入式 (3)，$v=0$，得
+\[
+|Y-x_n|>4z^n\mathcal D\ \ge\ 4z^n P(n) T.
+\]
+$T$ 按下表取积。对每行只取  $l\cdot n+6<p\le rn-6$ 内满足 $qA+b'3^n\equiv0\pmod p$ 的素数，其中 $\theta=b'/q=\beta/\alpha$ 既约，$l$ 乘 $n$ 表示区间左端的主项。\par
+{\sffamily\fontsize{10.9pt}{15pt}\selectfont\renewcommand{\arraystretch}{1.28}\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}\toprule
+三商 & $l$ & $r$ & $\theta$\\\midrule
+422 & .06487 & .06999 & $421/674398629$\\
+312 & .08109 & .08783 & $-1459/15411789$\\
+311 & .09267 & .09888 & $-5/177147$\\
+211 & .10811 & .12599 & $-7/24057$\\
+101 & .16217 & .17567 & $25/729$\\
+\bottomrule\end{tabular*}\par}
+各积分用二项式展开后乘 $h!$ 清分母。从清分母的 $\alpha$ 中除尽 2 至 192 的因子，剩余绝对值小于 $lH$。这些区间与 $P(n)$ 不交。由第 7 节及相应的上界，全部候选素数的对数和小于 $.04952n$。\par
+\vskip0pt}
+\typeout{SHEET13 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{12　同一匹配乘积的幂次增益}{sec14}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{12　同一匹配乘积的幂次增益}
+\emphb{定理 3。} 设 $d_T=\ln T/n$。只要下表的相应前提成立，就有
+\[
+\boxed{|Y-x_n|>4z^nT^w.}
+\]
+{\sffamily\fontsize{10.9pt}{15pt}\selectfont\renewcommand{\arraystretch}{1.28}\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}\toprule
+前提 & 权重 $w$ & 分段数 & 两项余量下界\\\midrule
+$d_T\ge.007$ & $3/2$ & 9 & $.000001011$\\
+$d_T\ge.015$ & $5/3$ & 26 & $.000001000$\\
+$d_T\ge.020$ & $17/10$ & 36 & $.000001000$\\
+\bottomrule\end{tabular*}\par}
+\emphb{证明。} 取 $m=k=n$，$v=0$，$c=1$，$j=2u$。按 $d_T$ 的位置选择 $u$。第 11 节各行的三个整商及总商保持不变。具体地，设 $x$ 依次为 $j/3,u/3,(1-u)/3,(1+j)/3$，对应商 $s$。逐组验证 $sr\le x\le(s+1)l$。左右各内缩 6 足以补偿取整及行号变化，故 $T$ 整除两行。\par
+取式 (3) 的 $D_0=T$，$y=zT^{(w-1)/n}$。第一项保留除去 $T$ 的节省。所需两式恰为
+\[
+\begin{aligned}
+ p_*-\ln2-d_T+\ln8/H&<0,\\
+ q_*-\ln(1.5/z)+(w-1)d_T+\ln8/H&<0 .
+ \end{aligned}
+\]
+表中每一段只验第一项左端和第二项右端。按第 7 节的直接素数估计重算 $\gamma$，71 段全部通过。覆盖的右端均为 $.05$，已超过候选总量。相同的公因子只约去一次，额外幂次来自允许选择无权时第一项稍大的参数。\par
+本节界与第 11 节界可取较大者。切换参数后，不能默认旧矩阵的其他素因子仍全部保留。\par
+\vskip0pt}
+\typeout{SHEET14 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{13　失败上界和三种窗口的比较}{sec15}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{13　失败上界和三种窗口的比较}
+取 $Y=Y_n$ 且假设失败。目标变为同时利用 $0<A<x_n$ 和两行的整除性。取 $v=0$，$c=1$，$(j,u)=(5/6,1/3)$，令 $V$ 为本组按第 11 节方法定义的全部大单进位匹配积。则
+\[
+\boxed{\ln V<.107593n.}
+\]
+取 $W=n/3$。第 7 节的直接素数估计给出 $\gamma>.209763549$。式 (3) 在 $y=.75$ 处用真实失败上界的较小常数，且两项都可再减 $\ln V/n$。扣除之前两项分别小于 $.107592179$ 和 $.098116073$，故上述结论成立。任取其中若干互不重叠的窗口，所得子积都满足同一上界。\par
+\emphb{另一种纯商型。} 第 6 节距离行有 $J<2\max(B,D)$，排除了 $(2,0,0)$。若改取 $(j,u,c)=(1.08,.48,.9375)$，令 $D_3$ 为 $(13n/80+6,27n/160-6]$ 内整除 $A+3^{n-6}$ 的素数积，则三商为 200，$|Y-x_n|>4(.557)^nD_3$。该窗全部权重仍不足以抵偿底数损失。\par
+\emphb{连续失败。} 若在第 8 节改用该处矩阵自己的全部大单进位匹配积 $B_{\rm all}$，则
+\[
+s+\tfrac12\log B_{\rm all}<.19989978 n .
+\]
+证明与式 (4) 相同。两行均可除以扩展后的素数积。三种矩阵各自选择命中条件，多个窗口能否相乘取决于它们是否为同一组整数评价提供互素的因子。\par
+\vskip0pt}
+\typeout{SHEET15 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\pdfbookmark[0]{14　适用范围与参考文献}{sec16}
+\setbox\sheet=\vbox{\hsize=\linewidth
+\fontsize{14.20pt}{25.56pt}\selectfont\parskip=11pt\abovedisplayskip=11pt\belowdisplayskip=8pt\abovedisplayshortskip=9pt\belowdisplayshortskip=8pt
+\hd{14　适用范围与参考文献}
+\emphb{计算依赖。} 第 6 节共有 45 段，覆盖 $[.00334,.6]$。第 12 节的 71 段记录在 bonus.txt 中。每行前两列是 $w$ 的分子与分母，接下来两列是区间端点乘 $10^7$，末列是 $u$ 乘 $10^6$。第 10 节所列三个程序在本版整理时已复算，输出与归档相同。本版未重跑第 7 节所用的两套大规模计算。\par
+\emphb{外部估计。} 对 $x\le10^{19}$ 在文献 [1] 的适用区间内使用定理 2 的式 (1.5)–(1.7)。对更大 $x$ 使用文献 [2] 预印版推论 15.1 和表 14 的 $19\ln 10$ 行。第 7 节的区间下界在两端跨过分界点时仍成立，因为较小端点的误差可由 $2\cdot10^{-8}b$ 控制。估计候选素数总量时使用对应的上界。\par
+\emphb{结论的限制。} 最近整数的双侧距离下界不能区分上下方向。匹配素数积在指定窗口内可能为 1。在 $Y_n$ 与 6 互素且没有额外匹配时，本文的距离界与需要排除的 $(3/4)^n$ 之间仍有指数差距。本文为研究预印稿，尚未经同行评议。\par
+\subhd{参考文献}
+{\fontsize{11pt}{16pt}\selectfont\parskip=3pt
+1. Jan Büthe. \href{https://doi.org/10.1090/mcom/3264}{An analytic method for bounding $\psi(x)$}. Mathematics of Computation 87 (312), 1991–2009 (2018). \href{https://arxiv.org/abs/1511.02032}{预印版}.\par
+2. Samuel Broadbent, Habiba Kadiri, Allysa Lumley, Nathan Ng, Kirsten Wilk. \href{https://doi.org/10.1090/mcom/3643}{Sharper bounds for the Chebyshev function $\theta(x)$}. Mathematics of Computation 90 (331), 2281–2315 (2021). \href{https://arxiv.org/abs/2002.11068}{预印版}.\par
+3. Laurent Habsieger. \href{https://doi.org/10.4064/aa106-3-7}{Explicit lower bounds for $\|(3/2)^k\|$}. Acta Arithmetica 106 (3), 299–309 (2003).\par
+4. Wadim Zudilin. \href{https://doi.org/10.5802/jtnb.588}{A new lower bound for $\|(3/2)^k\|$}. Journal de théorie des nombres de Bordeaux 19 (1), 311–323 (2007).\par
+}
+\vskip0pt}
+\typeout{SHEET16 HEIGHT \the\ht\sheet\space TARGET \the\textheight}
+\noindent\ifdim\ht\sheet>\textheight \resizebox*{!}{.995\textheight}{\box\sheet}\else\box\sheet\fi
+\par\clearpage
+\end{document}

@@ -1,0 +1,18 @@
+M entropy 318257084147 318257084148 in units of 1e-12
+tail rate 287230640048 287230640049 in units of 1e-12
+dyadic weight 287205533942 287205534266 in units of 1e-12
+entropy, truncation, dimension thresholds PASS
+shared band 1 337/1000 461/1250 lower x1e12 31774445633
+shared band 2 461/1250 2003/5000 lower x1e12 31773366690
+shared band 3 2003/5000 1081/2500 lower x1e12 31772329786
+shared band 4 1081/2500 2321/5000 lower x1e12 31771330360
+shared band 5 2321/5000 62/125 lower x1e12 31770364619
+window coefficients PASS
+old Euclidean threshold x4 142938480789 152128780351 in units of 1e-12
+normalized threshold x4 114510911120 123699709709 in units of 1e-12
+old splitting bounds PASS
+thin margin x1e12 lower 115779521775
+variable even group count PASS
+normalized prediction log width /n upper x1e12 -227341154
+partial quotient prediction PASS
+F125 certificate PASS

@@ -1,0 +1,18 @@
+old grid and direct layer estimates; scale 1e9
+base 560000000 K 190 single bands 190 bits 82264 double bands 103
+G,P lower, X,U upper, V lower 140532517 1777665760 142647187 1774459711 125241745
+P-X, P-U lower 1635018574 3206050
+single carry 1000 599147
+higher prime powers 84506
+tails and exclusions, small and large endpoint costs 3367215 34007 847
+U 34273
+long backward 58616
+D upper 2868
+orbit 47267
+nearest previous 738098215
+phase width 340396666
+in-phase 916144453
+empty 87620507
+shifted 58616
+real fill 222572
+F119 GRID PASS

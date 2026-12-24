@@ -1,0 +1,22 @@
+small brute minima 464
+exact rational mark tests 720
+n primes vertical (bits M1,bits min^2,exact exclusion) (same M2) parallel bound bits
+1800 124 0 (570, 569, 0) (572, 572, 0) combined 1 parallel False bound bits 604
+2700 174 1 (853, 853, 0) (852, 849, 0) combined 1 parallel False bound bits 873
+3600 220 0 (1133, 1129, 1) (1107, 1105, 1) combined 1 parallel False bound bits 1105
+4500 277 0 (1415, 1414, 0) (1494, 1491, 1) combined 1 parallel False bound bits 1419
+5400 312 0 (1651, 1651, 1) (1711, 1710, 1) combined 1 parallel False bound bits 1641
+6300 364 0 (1963, 1963, 0) (2044, 2043, 1) combined 1 parallel False bound bits 1963
+7200 403 0 (2244, 2242, 1) (2273, 2273, 1) combined 1 parallel False bound bits 2202
+8100 445 0 (2549, 2548, 1) (2511, 2510, 1) combined 1 parallel False bound bits 2447
+9000 487 0 (2836, 2833, 1) (2780, 2780, 1) combined 1 parallel False bound bits 2689
+9900 534 0 (3103, 3101, 1) (3130, 3130, 1) combined 1 parallel False bound bits 3058
+10000 542 1 (3143, 3142, 1) (3189, 3183, 1) combined 1 parallel False bound bits 3099
+10800 575 0 (3395, 3393, 1) (3393, 3393, 1) combined 1 parallel False bound bits 3319
+11700 621 0 (3689, 3689, 1) (3705, 3704, 1) combined 1 parallel False bound bits 3685
+12600 659 0 (4022, 4022, 1) (3895, 3895, 1) combined 1 parallel False bound bits 3881
+13500 702 1 (4270, 4269, 1) (4238, 4236, 1) combined 1 parallel False bound bits 4186
+14400 744 0 (4557, 4555, 1) (4529, 4524, 1) combined 1 parallel False bound bits 4413
+directions, vertical, excluded, parallel, joint exclusion 7183 3 14 0 16
+planted tests 32
+exact integer tests PASS

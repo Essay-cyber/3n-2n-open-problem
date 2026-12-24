@@ -1,4 +1,4 @@
-# Research Manuscripts Index (F1–F104) / 研究稿件总索引
+# Research Manuscripts Index (F1–F129) / 研究稿件总索引
 
 This directory archives all research manuscripts in chronological order (Chinese originals in Markdown and PDF).  
 本目录按研究推进顺序归档 F1–F104 全部阶段性手稿（Markdown 与 PDF 版本）。
@@ -18,3 +18,8 @@ This directory archives all research manuscripts in chronological order (Chinese
 | `F99_F104_opt_beta_and_sos/` | F99–F104 | Optimal $\beta_*$, 3 infinite 17-adic rays, sums-of-squares & resultant uniqueness | 最优比例、三条 17 进无限序列与平方和结式唯一性 | `verify/f99_f104/` |
 
 > **Note on internal cross-references**: Individual manuscripts occasionally cite earlier internal draft snapshots (`v15`–`v24`). For a unified, self-contained synthesis of all results F1–F104, please refer to [`overview/RESEARCH_OVERVIEW.md`](../overview/RESEARCH_OVERVIEW.md).
+
+
+## F105–F129 continuation / 后续成果
+
+See the [new index](../overview/F105_F129_INDEX.md) for all twenty manuscript stages, including F121.

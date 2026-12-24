@@ -1,0 +1,6 @@
+thin sample 14400 k 10 bits 6219 min group bits 577 planted digit tests 30
+thin sample 18000 k 12 bits 7721 min group bits 596 planted digit tests 36
+thin sample 24000 k 16 bits 10207 min group bits 596 planted digit tests 48
+thin sample 36000 k 24 bits 15181 min group bits 576 planted digit tests 72
+total planted digits 186
+F125 variable groups PASS

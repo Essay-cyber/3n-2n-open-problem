@@ -1,0 +1,8 @@
+carry 0,1,2 [3098, 6056, 384] boundary cases [230, 243] alpha zero 214 residues 79734
+avoidance constants PASS
+short menu reciprocal sum upper 7390355279625375
+polynomial length PASS
+toy n 3000 p count 351 classes 2737 surviving residues in [0,1800) 19
+toy n 10000 p count 1061 classes 13697 surviving residues in [0,1800) 0
+toy n 50000 p count 4662 classes 120981 surviving residues in [0,1800) 0
+F122 LOCAL PASS

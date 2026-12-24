@@ -1,0 +1,4 @@
+integer checks 2..99 PASS; 32 contiguous logs; min 5528886
+32768 direct checks of leaf residues PASS
+full scan matches 32 logs
+F119 WINDOWS PASS

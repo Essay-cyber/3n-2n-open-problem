@@ -1,0 +1,6 @@
+six witnesses log cost /n upper in 1e-12 units: 42992378 42992379
+common prime log /n lower in 1e-12 units: 166626880829 166626880830
+R rate lower in 1e-12 units: 28316471989 28316471990
+R rate upper in 1e-12 units: 28344421508 28344421509
+J/s log /n upper in 1e-12 units: 87275000645 87275000646
+F126 rational checks PASS

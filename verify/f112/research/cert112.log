@@ -1,0 +1,21 @@
+cells 64
+C 340033725 (3, 0, 0)
+d-3C 503973814 (0, 0, 0)
+d-4C 164002163 (0, 0, 0)
+d+ 1539429160 (3, 3, 3)
+gamma 187959500 (3, 3, 0)
+count 44 (0, 1, 3)
+slope 4909545 (3, 3, 0)
+C+slope 344786626 (3, 3, 0)
+cutoff .28058 margin >= 11281
+cutoff .28414 margin >= 25743
+coarse 4059/12500 -3889 -3823
+coarse 32473/100000 8430 8497
+fixed excess2, excess3, slope >= 2009122 19345 192490
+moving excess2, excess3, slope >= 5999122 3999345 2948895
+moving positive cone 39/10000 margin >= 3825234
+moving positive cone 131/20000 margin >= 23593
+scaled CF simultaneous 851/1000 131/20000 margin >= 309783
+scaled CF simultaneous 7/20 14207/50000 margin >= 3935272
+trimmed log mass per M >= 861419876
+F112 BOUNDS PASS

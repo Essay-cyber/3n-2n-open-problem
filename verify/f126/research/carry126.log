@@ -1,0 +1,22 @@
+intervals 20831 aligned 1420 p-power checks 8838
+second-layer formula 2116
+extra weighted dyadic factors 16506 extra sums at sampled primes 767
+n, primes, U* hits, CF size valid, spacing valid, unique conditional digits, scalar rejection
+1920 47 0 6 1 6 1
+2304 55 0 6 1 6 1
+2688 63 0 6 1 6 1
+3072 70 0 6 1 6 1
+3840 86 0 6 1 6 1
+4608 100 0 6 1 6 1
+5376 112 0 6 1 6 1
+6144 130 0 6 1 6 1
+6912 140 1 6 1 6 1
+7680 157 0 6 1 6 1
+8448 169 0 6 1 6 1
+9216 184 0 6 1 6 1
+10752 206 0 6 1 6 1
+12288 237 1 6 1 6 1
+15360 288 0 6 1 6 1
+18432 341 0 6 1 6 1
+totals 2385 2 96 16 96 16
+F126 carry tests PASS

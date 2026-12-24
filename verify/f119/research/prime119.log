@@ -1,0 +1,78 @@
+Bounds at scale 1e9. Lower margins rounded down.
+sigma 403562
+logprime 70
+matching-reserve 2485
+no matching 21357063
+prime-total 9949086
+small orders 828909
+F118-corrected 999
+F118-first-tag 296919
+F118-v3 1727
+F118-dyadic 939
+F118-line 17315999
+F118-v3-r 13724
+F118-shift 30939
+lambda x1000 (1018, 400, 618)
+base 715827915 K 320 single bands 320 bits 241274 double bands 113
+G,P lower, X,U upper, V lower 106326182 1869176150 370906213 1846042379 298822498
+P-X, P-U lower 1498269937 23133771
+S minimum 119860
+S over Xk 16259860
+cost 5135
+r nonzero 5320000
+r zero 4395995
+G1 214389
+G2 207862288
+G3 58323449
+G4 178221
+tail 85601
+first51 379588
+pool 902101732
+high orders 21610000
+cover22 397064148
+cover51 882625590
+window min q 1191393
+minimum count 24069773
+lambda x1000 (1038, 431, 607)
+base 715827915 K 320 single bands 320 bits 241215 double bands 112
+G,P lower, X,U upper, V lower 121999172 1887889342 337505523 1959580044 318597519
+P-X, P-U lower 1550383820 -71690701
+S minimum 89860
+S over Xk 1074230
+cost 10695
+r nonzero 840000
+r zero 144978
+G1 276773
+G2 228949286
+G3 50821211
+G4 406270
+tail 271722
+first51 648114
+pool 1109890988
+high orders 246010000
+cover22 117389939
+cover51 162175650
+window min q 844820
+minimum count 18413128
+lambda x1000 (1038, 431, 607)
+base 715827915 K 320 single bands 320 bits 241215 double bands 112
+G,P lower, X,U upper, V lower 121999172 1887889342 337505523 1959580044 318597519
+P-X, P-U lower 1550383820 -71690701
+S minimum 89860
+S over Xk 1074230
+cost 10695
+r nonzero 840000
+r zero 144978
+G1 163963
+G2 219612693
+G3 45363806
+G4 6053424
+tail 85601
+first51 379588
+pool 1107844951
+high orders 246010000
+cover22 798328397
+cover51 1705546066
+window min q 1191393
+minimum count 30688546
+F119 MATRICES PASS

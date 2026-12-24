@@ -1,0 +1,2 @@
+direct n=2..99; nearest <= .75^n: [2,3,4,7] floor failures: []
+inclusive [100,134217827] leaves 8388608 visits 134217728 hits 0 PASS

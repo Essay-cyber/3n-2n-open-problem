@@ -1,0 +1,7 @@
+natural slack per index > 320 e-9
+(682438777, 432334602, 1199900000, '.19990', None) W0 858921916 need-upper-1e9 203932909 goal 203933709 p q upper-1e9 1199899539 1199899538
+K 5500 intervals 2747 width lower-1e9 204136188
+natural slack per index > 266 e-9
+(945947368, 472973684, 1000000000, '0', '.58070') W0 715827916 need-upper-1e9 234291455 goal 234292255 p q upper-1e9 999999615 1369097177
+K 5500 intervals 2752 width lower-1e9 234436911
+ARCHIMEDEAN PASS; interval sums still require sieve120.cpp

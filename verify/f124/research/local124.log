@@ -1,0 +1,4 @@
+panel 1 primes 256 M bits 3143 min squared bits 3142 unique by area True exceeds rounded cap True
+panel 2 primes 286 M bits 3189 min squared bits 3183 unique by area True exceeds rounded cap True
+parallel False
+diagnostic only: below analytic threshold

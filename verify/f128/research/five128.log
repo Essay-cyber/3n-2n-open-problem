@@ -1,0 +1,10 @@
+n m J bitlength(K) 2400 236 401 23
+j 0 groups 10000 max epsilon 5.14512e-11 range -13 13
+j 1 groups 10000 max epsilon 4.19499e-20 range -14 14
+n m J bitlength(K) 4800 468 801 51
+j 0 groups 10000 max epsilon 3.42304e-08 range -14 14
+j 1 groups 10000 max epsilon 2.62869e-17 range -13 13
+n m J bitlength(K) 7200 701 1201 78
+j 0 groups 10000 max epsilon 7.65793e-15 range -13 13
+j 1 groups 10000 max epsilon 5.82569e-24 range -13 13
+five128 PASS

@@ -1,0 +1,14 @@
+quadratic cycle 1 6 6 6 1 10 2 5 1 4 3 3 56 3 3 4 1 5 2 10
+quadratic cycle 2 5 1 4 3 3 56 3 3 4 1 5 2 10 1 6 6 6 1 10
+strict cylinder 493/573 265/308
+strict cylinder 308/669 401/871
+gap 683671074325 683671074326 in units 1e-12
+entropy 633232590722 633232590723 in units 1e-12
+first rate before G 177513312252 177513312253 in units 1e-12
+positive G terms 191
+G/n 69941646117 72156437841 in units 1e-12
+ln(q0)/n 381236964826 385777925604 in units 1e-12
+tail+match 105310009308 107571813918 in units 1e-12
+T pool vs lower 51543318502 52309713980 in units 1e-12
+incidence and unique convergent PASS
+F123 exact bounds PASS

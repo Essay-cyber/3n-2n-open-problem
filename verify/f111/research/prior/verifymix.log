@@ -1,0 +1,13 @@
+225 3 index floorlog 3968 s3 divides E False
+225 4 index floorlog 0 s3 divides E True
+282 3 index floorlog 4997 s3 divides E False
+282 4 index floorlog 0 s3 divides E True
+447 3 index floorlog 7954 s3 divides E False
+447 4 index floorlog 0 s3 divides E True
+225 12 new factors vs initial 4061 max input bits 821 height 73 Ebits 333 Tbits 333
+282 12 new factors vs initial 43 max input bits 1030 height 135 Ebits 464 Tbits 464
+447 12 new factors vs initial 232691 max input bits 1643 height 243 Ebits 762 Tbits 762
+225 16 new factors vs initial 117769 max input bits 803 height 74 Ebits 349 Tbits 349
+282 16 new factors vs initial 1763 max input bits 1012 height 125 Ebits 469 Tbits 469
+447 16 new factors vs initial 232691 max input bits 1627 height 224 Ebits 753 Tbits 753
+COMBINATION PASS

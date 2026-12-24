@@ -1,0 +1,11 @@
+225 70 35 equal_floor 170 lower_floor 33 norm 40 bits(w) 75 a,c 1305 1064
+282 87 43 equal_floor 214 lower_floor 41 norm 47 bits(w) 91 a,c 543 439
+447 140 70 equal_floor 344 lower_floor 87 norm 96 bits(w) 136 a,c 867 706
+561 175 87 equal_floor 419 lower_floor 102 norm 109 bits(w) 169 a,c 1629 1321
+669 210 105 equal_floor 489 lower_floor 125 norm 137 bits(w) 192 a,c 3897 3172
+225 62 25 equal_floor 86 lower_floor -45 norm -40 bits(w) 74 a,c 1233 904
+282 77 31 equal_floor 83 lower_floor -58 norm -48 bits(w) 77 a,c 81 59
+447 124 50 equal_floor 156 lower_floor -83 norm -77 bits(w) 127 a,c 2457 1798
+561 155 62 equal_floor 165 lower_floor -101 norm -92 bits(w) 145 a,c 81 59
+669 186 75 equal_floor 200 lower_floor -126 norm -121 bits(w) 179 a,c 3681 2692
+ADJACENT PASS

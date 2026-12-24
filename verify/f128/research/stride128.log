@@ -1,0 +1,7 @@
+n v e2 e3 saved_factor 2000 20 0 2 8
+n v e2 e3 saved_factor 4001 40 3 4 8
+n v e2 e3 saved_factor 10000 100 12 8 72
+n v e2 e3 saved_factor 20001 200 27 16 648
+n v e2 e3 saved_factor 40000 400 57 39 24
+n v e2 e3 saved_factor 100000 1000 144 98 576
+stride128 PASS

@@ -1,0 +1,6 @@
+injected windows 3840 jumps 2175 fractional 693 q=1 510
+multi-group windows 30
+allocation case 0 points 15 fresh used 0
+allocation case 1 points 15 fresh used 0
+allocation case 2 points 15 fresh used 90
+F126 jump tests PASS
