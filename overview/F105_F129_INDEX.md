@@ -44,3 +44,22 @@ These are versioned research manuscripts and archived reproducibility materials,
 - F126 §2: retain the manuscript’s conditions on the binomial-GCD formula, including its specified N, d, m and large-index regime. It is not a general identity.
 - F129 reports a distance lower bound 0.58073^n for n≥5 with inherited finite checks, and 0.580770^n in its stated sufficiently-large range. Its 0.580775 result is a limit of a specified two-row common-factor/triangle-inequality method, not an upper bound on actual distances. These are manuscript claims, not verified anew by publication.
 - Some newer large computations use C/GMP or C++ in addition to Python/Node. Consult each archive README and PUBLICATION.md before executing.
+
+## Independent notes
+
+以下成果按日期列出，沿用原稿标题，未续编 F 编号。三篇短稿给出方法限制或必要条件。区间证书只覆盖日志记录的有限范围。
+
+| 日期 | 研究材料 | 结论与范围 |
+|---|---|---|
+| 2026-12-26 | [多移位素因子的强制分离](../papers/independent/Waring_Shifted_Primes_20261226.md) | 对充分大的潜在最小反例，$\operatorname{ord}_q(9)>k$ 的素因子最多命中一个移位。乘积对数的下界针对整族移位。 |
+| 2026-12-25 | [固定素数的 Witt 进位](../papers/independent/Waring_Witt_Carry_Valuations_20261225.md) | 给出 $p=2,3$ 的各层精确赋值，分离已知线性因子，说明单个高层进位的限制。 |
+| 2026-12-24 | [固定三形式下的低维辅助多项式障碍](../papers/independent/Waring_ThreeForm_Obstruction_20261224.md) | 在指定平衡次数条件下，共线替代有强制消失阶。证明覆盖普通复制及文中定义的 Frobenius 替代。 |
+| 2026-12-23 | [单乘数整段独立整数证书](../verify/independent_block_20261223/README_zh.md) · [日志](../verify/independent_block_20261223/block_log.csv) · [复算](../verify/independent_block_20261223/README.md) | 前缀和 61 个连续区间覆盖 $2\le n\le 3{,}343{,}242{,}280$。双侧 $0.755^n$ 界从 $n=8003$ 起，止于同一上限。 |
+
+**与 F121 的关系**
+
+[第 1 节](../papers/F121/ATG_F121_v37.md) 的 $P$ 只收取两个指定窗口的素数。对 $A+3^{n-2}$，要求 $0.326n<q\le 0.648n$。对 $A+3^{n-4}$，要求 $0.218n<q\le 0.315n$。新稿的 $R$ 允许更多移位，按乘法阶筛选，尚未推出 $\ln P\ge 0.25584n$。参见 [F123 第 13 节](../papers/F123/ATG_F123_v39.md) 对窗口乘积的说明。
+
+**Reading guide**
+
+The 26 December note separates large-order prime factors across a growing family of shifts. Its polylogarithmic lower bound for $\ln R$ does not imply the linear bound for the two windows in F121. The other notes study restrictions on auxiliary polynomials and fixed-prime Witt carries. The independent computation covers only the recorded finite range. These results leave the all-index distance bound in [F129](../papers/F129/ATG_F129_v45.md) unchanged.

@@ -1,0 +1,2 @@
+61 blocks; last E=3,343,242,280; arithmetic and continuity PASS.
+Finite two-sided bound .755^n holds for 8003 <= n <= 3,343,242,280, if the stored slices are authentic.

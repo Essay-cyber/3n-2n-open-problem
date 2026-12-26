@@ -1,7 +1,7 @@
 # Research Manuscripts Index (F1–F129) / 研究稿件总索引
 
-This directory archives all research manuscripts in chronological order (Chinese originals in Markdown and PDF).  
-本目录按研究推进顺序归档 F1–F104 全部阶段性手稿（Markdown 与 PDF 版本）。
+This directory contains the numbered manuscripts in Markdown and PDF and separate research notes in Markdown.  
+本目录按阶段归档 F1–F129 稿件，独立短稿另列。
 
 | Directory | Theorems | Topic (EN) | 主题（中文） | Corresponding Verification |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,3 +23,7 @@ This directory archives all research manuscripts in chronological order (Chinese
 ## F105–F129 continuation / 后续成果
 
 See the [new index](../overview/F105_F129_INDEX.md) for all twenty manuscript stages, including F121.
+
+## Independent notes
+
+[独立短稿与区间证书](../overview/F105_F129_INDEX.md#independent-notes) · [Three forms](../papers/independent/Waring_ThreeForm_Obstruction_20261224.md) · [Witt carries](../papers/independent/Waring_Witt_Carry_Valuations_20261225.md) · [Shifted primes](../papers/independent/Waring_Shifted_Primes_20261226.md)
