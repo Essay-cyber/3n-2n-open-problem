@@ -1,6 +1,6 @@
 # 华林取整问题的算术张量几何研究（F1–F129）
 
-> **2026 年 12 月 26 日** · [多移位素因子的强制分离](papers/independent/Waring_Shifted_Primes_20261226.md) 给出潜在最小反例的必要条件。[独立研究索引](overview/F105_F129_INDEX.md#independent-notes) 另收录三形式障碍、Witt 进位与有限区间证书。原猜想仍未解决。
+> **2026 年 12 月 26 日** · 新增[单个候选的移位乘积与大素因子](papers/independent/Waring_Shift_Squares_20261226.md)和[20 段上界](papers/independent/Waring_20_Blocks_20261226.md)等研究稿。全范围段数上界依赖既有有限证书，仍允许孤立反例。原猜想尚未解决。[独立研究索引](overview/F105_F129_INDEX.md#independent-notes) · [复算说明](verify/independent_20261226/README.md)
 
 > **2026-12-24 更新：** [F105–F129 研究稿件与复算资料总索引](overview/F105_F129_INDEX.md)（含恢复的 F121/v37）。下方 F1–F104 总览和 CI 为历史首发版本；后续成果以各稿条件、依赖及复算说明为准。原猜想仍未解决。
 

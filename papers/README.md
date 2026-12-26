@@ -27,3 +27,7 @@ See the [new index](../overview/F105_F129_INDEX.md) for all twenty manuscript st
 ## Independent notes
 
 [独立短稿与区间证书](../overview/F105_F129_INDEX.md#independent-notes) · [Three forms](../papers/independent/Waring_ThreeForm_Obstruction_20261224.md) · [Witt carries](../papers/independent/Waring_Witt_Carry_Valuations_20261225.md) · [Shifted primes](../papers/independent/Waring_Shifted_Primes_20261226.md)
+
+[Single-candidate shifts / 单点移位](independent/Waring_Shift_Squares_20261226.md) · [20 exceptional blocks / 20 段上界](independent/Waring_20_Blocks_20261226.md) · [Arithmetic checks / 复算说明](../verify/independent_20261226/README.md)
+
+The [index](../overview/F105_F129_INDEX.md#independent-notes) links each draft to its supporting script where available. These notes leave the conjecture open.

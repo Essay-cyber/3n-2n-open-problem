@@ -1,6 +1,6 @@
 # Waring's Floor Problem via Arithmetic Tensor Geometry (F1–F129)
 
-> **26 December 2026** · [Prime factors of shifted errors](papers/independent/Waring_Shifted_Primes_20261226.md) gives a necessary condition for a least counterexample. The [research index](overview/F105_F129_INDEX.md#independent-notes) also links the three-form and Witt carry notes and an independent finite certificate. The conjecture remains open.
+> **26 December 2026** · New research drafts on [prime factors from one candidate](papers/independent/Waring_Shift_Squares_20261226.md) and [a bound of 20 exceptional blocks](papers/independent/Waring_20_Blocks_20261226.md). The block count uses the archived finite certificate and leaves isolated exceptions possible. The conjecture remains open. [Research index](overview/F105_F129_INDEX.md#independent-notes) · [Reproduction guide](verify/independent_20261226/README.md)
 
 > **Update (2026-12-24):** [F105–F129 research manuscripts and verification archive](overview/F105_F129_INDEX.md) are now available, including the recovered F121/v37. The existing F1–F104 overview and CI below describe the original release; later stages have their own conditions and dependencies. The conjecture remains open.
 
