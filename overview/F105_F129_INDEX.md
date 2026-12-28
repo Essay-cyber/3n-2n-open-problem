@@ -47,6 +47,11 @@ These are versioned research manuscripts and archived reproducibility materials,
 
 ## Independent notes
 
+**[2026 年 12 月 27–28 日 · 22 篇独立研究稿 / 22 new drafts](RESEARCH_20261227_28.md)**  
+[Jacobi 特征和 · Jacobi sums](../papers/independent/Waring_Jacobi_Translation_20261228.md) · [SAC 分块商 · Block quotients](../papers/independent/Waring_SAC_Block_Quotients_20261228.md) · [复算 · Checks](../verify/independent_20261228/README.md)
+
+### Through 26 December · 12 月 26 日及以前
+
 以下材料保留各阶段的原稿，不续编 F 编号。研究稿仍需独立审阅。[复算说明](../verify/independent_20261226/README.md) 列出各稿的脚本、依赖和覆盖范围。
 
 - **单点限制**可从[单个候选的移位乘积](../papers/independent/Waring_Shift_Squares_20261226.md)读起。等差族和几何族的下标范围及素数分离条件不同。

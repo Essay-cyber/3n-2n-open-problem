@@ -1,4 +1,4 @@
-# Research Manuscripts Index (F1–F129) / 研究稿件总索引
+# Research Manuscripts Index / 研究稿件总索引
 
 This directory contains the numbered manuscripts in Markdown and PDF and separate research notes in Markdown.  
 本目录按阶段归档 F1–F129 稿件，独立短稿另列。
@@ -25,6 +25,11 @@ This directory contains the numbered manuscripts in Markdown and PDF and separat
 See the [new index](../overview/F105_F129_INDEX.md) for all twenty manuscript stages, including F121.
 
 ## Independent notes
+
+**27–28 December 2026 · 12 月 27–28 日**  
+[22 篇研究稿与核验入口 · Guide to 22 drafts](../overview/RESEARCH_20261227_28.md) · [Jacobi sums · 平移与二次特征和](independent/Waring_Jacobi_Translation_20261228.md) · [SAC block quotients · 分块商](independent/Waring_SAC_Block_Quotients_20261228.md) · [Checks · 复算](../verify/independent_20261228/README.md)
+
+### Through 26 December · 12 月 26 日及以前
 
 [独立短稿与区间证书](../overview/F105_F129_INDEX.md#independent-notes) · [Three forms](../papers/independent/Waring_ThreeForm_Obstruction_20261224.md) · [Witt carries](../papers/independent/Waring_Witt_Carry_Valuations_20261225.md) · [Shifted primes](../papers/independent/Waring_Shifted_Primes_20261226.md)
 

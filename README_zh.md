@@ -1,8 +1,4 @@
-# 华林取整问题的算术张量几何研究（F1–F129）
-
-> **2026 年 12 月 26 日** · 新增[单个候选的移位乘积与大素因子](papers/independent/Waring_Shift_Squares_20261226.md)和[20 段上界](papers/independent/Waring_20_Blocks_20261226.md)等研究稿。全范围段数上界依赖既有有限证书，仍允许孤立反例。原猜想尚未解决。[独立研究索引](overview/F105_F129_INDEX.md#independent-notes) · [复算说明](verify/independent_20261226/README.md)
-
-> **2026-12-24 更新：** [F105–F129 研究稿件与复算资料总索引](overview/F105_F129_INDEX.md)（含恢复的 F121/v37）。下方 F1–F104 总览和 CI 为历史首发版本；后续成果以各稿条件、依赖及复算说明为准。原猜想仍未解决。
+# 华林取整问题
 
 [![Verification](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml/badge.svg)](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -10,19 +6,42 @@
 
 **[English](README.md)** | **简体中文** | **[全景研究总览（F1–F104）](overview/RESEARCH_OVERVIEW.md)**
 
----
+**原猜想仍未解决。** 对每个整数 $n\ge 2$，下式是否恒成立？
 
-> ### 研究状态与诚实边界声明
->
-> **原华林取整猜想尚未证明。**
->
-> 对一切整数 $n \ge 2$，原猜想要求证明
-> $$\left\lfloor \frac{3^n - 1}{2^n - 1} \right\rfloor = \left\lfloor (3/2)^n \right\rfloor,$$
-> 它等价于目标区间 $[x_n, x_n + L_n]$（其中 $x_n = (3/2)^n,\ L_n = (3/4)^n$）内不包含整数。
->
-> - 本仓库**不宣称证明了原猜想**，也**未提高** $\|(3/2)^n\|$ 的无条件有效距离底数（仍未突破经典一维超几何极限 $\approx 0.58077$）。
-> - 本仓库公开发布 F1–F104 全部阶段性研究成果，均为**严格的无条件结构定理、障碍/不可能性定理、反例必要条件与可独立离线复算的精确整数证书**。
-> - 原 F1–F104 版核心复算程序**零第三方依赖**（仅使用 Python 3.10+ 标准库与 Node.js `BigInt`），全程采用**精确整数、有理数及向外舍入的区间算术**，不依赖浮点数近似。
+$$
+\left\lfloor\frac{3^n-1}{2^n-1}\right\rfloor
+=\left\lfloor(3/2)^n\right\rfloor
+$$
+
+令 $x_n=(3/2)^n$。等式失败当且仅当 $0<\lceil x_n\rceil-x_n<(3/4)^n$。本项目研究如何排除这样的单个指标。当前工作尚未提高全指标的无条件有效距离底数。
+
+## 最新进展 · 2026 年 12 月 29 日
+
+本次收录 12 月 27–28 日的 **22 篇研究稿**。[按主题阅读](overview/RESEARCH_20261227_28.md) · [复算说明](verify/independent_20261228/README.md)
+
+| 从这里开始 | 得到了什么 | 还缺什么 |
+|---|---|---|
+| [平方判别与 Jacobi 特征和](papers/independent/Waring_Jacobi_Translation_20261228.md) | 把失败判别写成步长为 8 的数列中是否出现完全平方。第 7 节证明移动中心的大值位置至多分成两段同公差数列。 | 真实中心仍可能单独命中。第 8 节式（23）的完整有符号和上界仍待证明。 |
+| [SAC 与分块商](papers/independent/Waring_SAC_Block_Quotients_20261228.md) | 在稿中采用的合成算术上同调（SAC）假设下，用少量低位选定候选商，并计算不同剩余类之间的修正量。 | 仍需独立证明式（19）的次数下界。 |
+| [有理提升与配对](papers/independent/Waring_Pair_Descent_20261227.md) | 在限定次数和高度的映射族中，三次与六次配对即使更换参数也不能接成长链。 | 尚未排除孤立配对，也不能假设每个反例都有提升。 |
+
+最新 Jacobi 稿第 2 节以后的算术论证可独立于 SAC 阅读。各稿保留自己的适用范围和外部依赖，尚待独立审阅。
+
+### 复算本次更新
+
+在仓库根目录运行下列命令。需要 Python 3.12 和 Node.js，无需第三方包。
+
+```sh
+python verify/independent_20261228/run_checks.py
+```
+
+本次核验通过了 18 个 Python 脚本和两段 JavaScript 附录，覆盖常数、恒等式和有限样例。页首徽章对应早期的 GitHub Actions 工作流。这些检查不能替代一般性证明。
+
+### 历史档案
+
+- [12 月 26 日及更早的独立研究](overview/F105_F129_INDEX.md#independent-notes)涵盖移位素因子、20 段上界及其有限证书依赖。
+- [F105–F129 研究稿与复算档案](overview/F105_F129_INDEX.md)含 F121 素数窗口和 F129 两行积分法。
+- [F1–F104 全景综述](overview/RESEARCH_OVERVIEW.md)及下方各节介绍早期算术张量几何研究。
 
 ---
 
@@ -40,7 +59,7 @@
 
 ---
 
-## 快速复现指南
+## F1–F104 复算指南
 
 ### 运行环境
 
@@ -67,7 +86,7 @@ python run_all_checks.py --stage f72_f76
 
 ---
 
-## 分阶段复核清单
+## F1–F104 分阶段复核清单
 
 | 目录 | 核心核验命令 | 运行环境 | 核验内容与证书规模 |
 | :--- | :--- | :--- | :--- |

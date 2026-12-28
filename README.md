@@ -1,8 +1,4 @@
-# Waring's Floor Problem via Arithmetic Tensor Geometry (F1–F129)
-
-> **26 December 2026** · New research drafts on [prime factors from one candidate](papers/independent/Waring_Shift_Squares_20261226.md) and [a bound of 20 exceptional blocks](papers/independent/Waring_20_Blocks_20261226.md). The block count uses the archived finite certificate and leaves isolated exceptions possible. The conjecture remains open. [Research index](overview/F105_F129_INDEX.md#independent-notes) · [Reproduction guide](verify/independent_20261226/README.md)
-
-> **Update (2026-12-24):** [F105–F129 research manuscripts and verification archive](overview/F105_F129_INDEX.md) are now available, including the recovered F121/v37. The existing F1–F104 overview and CI below describe the original release; later stages have their own conditions and dependencies. The conjecture remains open.
+# Waring’s floor problem
 
 [![Verification](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml/badge.svg)](https://github.com/Essay-cyber/3n-2n-open-problem/actions/workflows/verify.yml)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -10,19 +6,42 @@
 
 **English** | **[简体中文](README_zh.md)** | **[Panoramic Overview (F1–F104)](overview/RESEARCH_OVERVIEW.md)**
 
----
+**The conjecture remains open.** Does the following equality hold for every integer $n\ge 2$?
 
-> ### Status & Scope Notice
->
-> **The Waring floor conjecture remains OPEN.**
->
-> For every integer $n \ge 2$, the conjecture asks whether
-> $$\left\lfloor \frac{3^n - 1}{2^n - 1} \right\rfloor = \left\lfloor (3/2)^n \right\rfloor,$$
-> equivalently whether the interval $[x_n, x_n + L_n]$ with $x_n = (3/2)^n$ and $L_n = (3/4)^n$ contains no integer.
->
-> - This repository **does NOT claim a proof** of the conjecture and **does NOT improve** the unconditional effective distance base for $\|(3/2)^n\|$ beyond the classical single-variable hypergeometric barrier ($\approx 0.58077$).
-> - Every theorem (F1–F104) is a **rigorous structural result, obstruction/impossibility theorem, necessary condition on hypothetical counterexamples, or exact integer certificate**.
-> - The original F1–F104 verification scripts use **zero third-party libraries** (Python 3.10+ standard library and Node.js `BigInt` only) and rely exclusively on **exact integer arithmetic, exact rationals, and outward-rounded rational interval arithmetic** — no floating-point trust.
+$$
+\left\lfloor\frac{3^n-1}{2^n-1}\right\rfloor
+=\left\lfloor(3/2)^n\right\rfloor
+$$
+
+For $x_n=(3/2)^n$, failure is equivalent to $0<\lceil x_n\rceil-x_n<(3/4)^n$. The challenge is to rule out even one such index. The drafts do not improve the unconditional effective distance base for all indices.
+
+## Latest research · 29 December 2026
+
+This update collects **22 Chinese-language drafts** dated 27–28 December. [Bilingual reading guide](overview/RESEARCH_20261227_28.md) · [Reproduction guide](verify/independent_20261228/README.md)
+
+| Starting point | Result in the draft | Remaining question |
+|---|---|---|
+| [Squares and Jacobi sums](papers/independent/Waring_Jacobi_Translation_20261228.md) | Failure is equivalent to a square in a progression of step 8. For shifted centres, §7 confines large values to at most two progressions of equal step. | The actual ceiling could be the only hit. The signed-sum bound (23) in §8 is open. |
+| [SAC and block quotients](papers/independent/Waring_SAC_Block_Quotients_20261228.md) | Under the stated synthetic arithmetic cohomology (SAC) hypotheses, low bits select a quotient and the correction from other residue classes can be computed. | An independent degree bound in (19) is missing. |
+| [Rational lifts and pairs](papers/independent/Waring_Pair_Descent_20261227.md) | Within the specified degree and height ranges, cubic and sextic pairs cannot form a chain even if the parameter changes. | An isolated pair remains possible. A counterexample need not admit such a lift. |
+
+The arithmetic in the Jacobi note from §2 onward can be read independently of SAC. Each draft states its hypotheses and external inputs. The arguments await independent review.
+
+### Reproduce this update
+
+Run from the repository root with Python 3.12 and Node.js. No third-party packages are required.
+
+```sh
+python verify/independent_20261228/run_checks.py
+```
+
+All 18 Python scripts and both JavaScript appendices passed locally. The scripts check constants, identities and finite examples. The badge above tracks the earlier GitHub Actions workflow. Passing these checks does not prove the conjecture.
+
+### Earlier work
+
+- [Independent notes through 26 December](overview/F105_F129_INDEX.md#independent-notes) include shifted primes, the 20-block bound and its finite-certificate dependency.
+- [F105–F129 manuscripts and checks](overview/F105_F129_INDEX.md) include the F121 prime windows and the F129 two-row integral method.
+- [F1–F104 overview](overview/RESEARCH_OVERVIEW.md) and the sections below cover the early work on arithmetic tensor geometry.
 
 ---
 
@@ -40,7 +59,7 @@ The full research archive (F1–F104) is organized into **five thematic tracks**
 
 ---
 
-## Quick Start: Reproducing All Certificates
+## Reproducing the F1–F104 checks
 
 ### Requirements
 
@@ -67,7 +86,7 @@ python run_all_checks.py --stage f72_f76
 
 ---
 
-## Verification Matrix
+## F1–F104 verification matrix
 
 | Directory | Primary Command(s) | Runtime Env | Certified Scope |
 | :--- | :--- | :--- | :--- |
@@ -85,7 +104,7 @@ python run_all_checks.py --stage f72_f76
 
 ---
 
-## Repository Layout
+## Original F1–F104 repository layout
 
 ```text
 3n-2n-open-problem/
