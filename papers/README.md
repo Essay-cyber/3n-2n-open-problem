@@ -26,6 +26,9 @@ See the [new index](../overview/F105_F129_INDEX.md) for all twenty manuscript st
 
 ## Independent notes
 
+**29–31 December 2026 · 12 月 29–31 日**  
+[41 篇研究稿 · Guide to 41 drafts](../overview/RESEARCH_20261229_31.md) · [23 个商系数 · Full quotient](independent/Waring_Full_Quotient_20261231.md) · [混合指数缩放 · Mixed scaling](independent/Waring_Mixed_Scaling_20261231.md) · [复算 · Checks](../verify/independent_20261231/README.md)
+
 **27–28 December 2026 · 12 月 27–28 日**  
 [22 篇研究稿与核验入口 · Guide to 22 drafts](../overview/RESEARCH_20261227_28.md) · [Jacobi sums · 平移与二次特征和](independent/Waring_Jacobi_Translation_20261228.md) · [SAC block quotients · 分块商](independent/Waring_SAC_Block_Quotients_20261228.md) · [Checks · 复算](../verify/independent_20261228/README.md)
 

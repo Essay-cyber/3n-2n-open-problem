@@ -15,30 +15,39 @@ $$
 
 For $x_n=(3/2)^n$, failure is equivalent to $0<\lceil x_n\rceil-x_n<(3/4)^n$. The challenge is to rule out even one such index. The drafts do not improve the unconditional effective distance base for all indices.
 
-## Latest research · 29 December 2026
+## Latest research · 31 December 2026
 
-This update collects **22 Chinese-language drafts** dated 27–28 December. [Bilingual reading guide](overview/RESEARCH_20261227_28.md) · [Reproduction guide](verify/independent_20261228/README.md)
+[Guide to 41 new drafts](overview/RESEARCH_20261229_31.md) · [Reproduction guide](verify/independent_20261231/README.md) · [Latest manuscript](papers/independent/Waring_Full_Quotient_20261231.md)
 
-| Starting point | Result in the draft | Remaining question |
+**How many divisibility tests can a nonzero integer pass?** The notes of 29–31 December move from counting windows to studying quotient coefficients. Under the assumptions of the latest draft, the third coefficient $d_2$ is nonzero even though it is divisible by both $A^3$ and $B^4$, where $A$ is a power of 2 and $B$ is a power of 3. Joint divisibility alone leaves room for a nonzero value.
+
+Assume a failure at $n\ge 20\,000\,000$. Set $V_n=\lceil(3/2)^n\rceil$, $E_n=2^nV_n-3^n$ and $m=\log_2(3^n/E_n)$. With the scaling, degree and height conditions of (1)–(5) in the [latest draft](papers/independent/Waring_Full_Quotient_20261231.md), the least coefficient height of a nontrivial integer polynomial relation among the 23 quotient coefficients satisfies
+
+$$
+2^{m/24-24}<\mu_\infty\le 2^{m/24+1}.
+$$
+
+Height here is the maximum absolute coefficient. The divisibility example also assumes $3\nmid V_n$. The exponent $1/24$ measures relation height in these coordinates. The effective distance bound for all indices remains unchanged.
+
+| Suggested reading | Main result | What remains open |
 |---|---|---|
-| [Squares and Jacobi sums](papers/independent/Waring_Jacobi_Translation_20261228.md) | Failure is equivalent to a square in a progression of step 8. For shifted centres, §7 confines large values to at most two progressions of equal step. | The actual ceiling could be the only hit. The signed-sum bound (23) in §8 is open. |
-| [SAC and block quotients](papers/independent/Waring_SAC_Block_Quotients_20261228.md) | Under the stated synthetic arithmetic cohomology (SAC) hypotheses, low bits select a quotient and the correction from other residue classes can be computed. | An independent degree bound in (19) is missing. |
-| [Rational lifts and pairs](papers/independent/Waring_Pair_Descent_20261227.md) | Within the specified degree and height ranges, cubic and sextic pairs cannot form a chain even if the parameter changes. | An isolated pair remains possible. A counterexample need not admit such a lift. |
+| [23 quotient coefficients](papers/independent/Waring_Full_Quotient_20261231.md) | Section 4 bounds the minimum height from both sides. Section 7 extracts a 3-adic congruence of degree at most three. | Can the real and 3-adic conditions on the same coefficients exclude the actual error? |
+| [Mixed scaling](papers/independent/Waring_Mixed_Scaling_20261231.md) | The first-layer test covers every positive error in the counterexample range. | The two exponents generally differ after scaling. The new point need not be another failure of the original equality. |
+| [A three-dimensional test](papers/independent/Waring_Quotient_Alternative_20261231.md) | Inside the stated windows, one obtains a small quadratic value or separation of 19 quotient coefficients. | Sparsity among synthetic candidates cannot rule out the unique actual error. |
 
-The arithmetic in the Jacobi note from §2 onward can be read independently of SAC. Each draft states its hypotheses and external inputs. The arguments await independent review.
+### Reproduce the two latest drafts
 
-### Reproduce this update
+Run from the repository root with Python 3.12. These two checks use only the standard library.
 
-Run from the repository root with Python 3.12 and Node.js. No third-party packages are required.
+~~~sh
+python verify/independent_20261231/run_checks.py --group core
+~~~
 
-```sh
-python verify/independent_20261228/run_checks.py
-```
-
-All 18 Python scripts and both JavaScript appendices passed locally. The scripts check constants, identities and finite examples. The badge above tracks the earlier GitHub Actions workflow. Passing these checks does not prove the conjecture.
+The [full reproduction guide](verify/independent_20261231/README.md) covers 39 Python scripts, two JavaScript appendices and a separate C++/GMP example. The badge above tracks the earlier workflow. The drafts await independent mathematical review.
 
 ### Earlier work
 
+- [22 drafts from 27–28 December](overview/RESEARCH_20261227_28.md) cover Jacobi sums, conditional SAC results and rational lifts. [Reproduction guide](verify/independent_20261228/README.md)
 - [Independent notes through 26 December](overview/F105_F129_INDEX.md#independent-notes) include shifted primes, the 20-block bound and its finite-certificate dependency.
 - [F105–F129 manuscripts and checks](overview/F105_F129_INDEX.md) include the F121 prime windows and the F129 two-row integral method.
 - [F1–F104 overview](overview/RESEARCH_OVERVIEW.md) and the sections below cover the early work on arithmetic tensor geometry.

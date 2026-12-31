@@ -15,30 +15,39 @@ $$
 
 令 $x_n=(3/2)^n$。等式失败当且仅当 $0<\lceil x_n\rceil-x_n<(3/4)^n$。本项目研究如何排除这样的单个指标。当前工作尚未提高全指标的无条件有效距离底数。
 
-## 最新进展 · 2026 年 12 月 29 日
+## 最新进展 · 2026 年 12 月 31 日
 
-本次收录 12 月 27–28 日的 **22 篇研究稿**。[按主题阅读](overview/RESEARCH_20261227_28.md) · [复算说明](verify/independent_20261228/README.md)
+[按主题阅读 41 篇新稿](overview/RESEARCH_20261229_31.md) · [复算指南](verify/independent_20261231/README.md) · [最新稿全文](papers/independent/Waring_Full_Quotient_20261231.md)
 
-| 从这里开始 | 得到了什么 | 还缺什么 |
+**一个非零整数能通过多少层整除检验？** 12 月 29–31 日的研究从窗口计数推进到纯幂商系数。在最新稿的假设下，第 3 个商系数 $d_2$ 非零，却能同时被 $A^3$ 和 $B^4$ 整除，其中 $A$ 是 2 的幂，$B$ 是 3 的幂。这解释了为什么两端同时整除仍不足以迫使整数为零。
+
+假设某个 $n\ge 20\,000\,000$ 使等式失败。记 $V_n=\lceil(3/2)^n\rceil$、$E_n=2^nV_n-3^n$、$m=\log_2(3^n/E_n)$。在[最新稿](papers/independent/Waring_Full_Quotient_20261231.md)式（1）至（5）的缩放和次数、高度条件下，23 个商系数之间的非平凡整系数多项式关系，其最小系数高度满足
+
+$$
+2^{m/24-24}<\mu_\infty\le 2^{m/24+1}.
+$$
+
+这里的高度按系数绝对值的最大值计算。上面的双端整除结论还要求 $3\nmid V_n$。指数 $1/24$ 描述这种关系的高度，原问题的全指标距离下界仍未提高。
+
+| 阅读顺序 | 主要内容 | 限制 |
 |---|---|---|
-| [平方判别与 Jacobi 特征和](papers/independent/Waring_Jacobi_Translation_20261228.md) | 把失败判别写成步长为 8 的数列中是否出现完全平方。第 7 节证明移动中心的大值位置至多分成两段同公差数列。 | 真实中心仍可能单独命中。第 8 节式（23）的完整有符号和上界仍待证明。 |
-| [SAC 与分块商](papers/independent/Waring_SAC_Block_Quotients_20261228.md) | 在稿中采用的合成算术上同调（SAC）假设下，用少量低位选定候选商，并计算不同剩余类之间的修正量。 | 仍需独立证明式（19）的次数下界。 |
-| [有理提升与配对](papers/independent/Waring_Pair_Descent_20261227.md) | 在限定次数和高度的映射族中，三次与六次配对即使更换参数也不能接成长链。 | 尚未排除孤立配对，也不能假设每个反例都有提升。 |
+| [23 个商系数与双端整除](papers/independent/Waring_Full_Quotient_20261231.md) | 第 4 节给出高度的双边界，第 7 节提取次数至多 3 的三进同余。 | 还需利用同一条关系在实数和三进处的系数约束排除真实误差。 |
+| [混合指数缩放](papers/independent/Waring_Mixed_Scaling_20261231.md) | 任意大小的反例误差都能转入首层检验。 | 变换后两个指数通常不同，不能当作新的同指数反例。 |
+| [三维检验与商系数分离](papers/independent/Waring_Quotient_Alternative_20261231.md) | 在给定窗口内区分二次小值与 19 个商系数分离两种情况。 | 合成候选的稀疏性不能排除唯一的真实误差。 |
 
-最新 Jacobi 稿第 2 节以后的算术论证可独立于 SAC 阅读。各稿保留自己的适用范围和外部依赖，尚待独立审阅。
+### 复算最新两篇
 
-### 复算本次更新
+在仓库根目录运行，只需 Python 3.12 标准库。
 
-在仓库根目录运行下列命令。需要 Python 3.12 和 Node.js，无需第三方包。
+~~~sh
+python verify/independent_20261231/run_checks.py --group core
+~~~
 
-```sh
-python verify/independent_20261228/run_checks.py
-```
-
-本次核验通过了 18 个 Python 脚本和两段 JavaScript 附录，覆盖常数、恒等式和有限样例。页首徽章对应早期的 GitHub Actions 工作流。这些检查不能替代一般性证明。
+[完整复算指南](verify/independent_20261231/README.md)列出 39 个 Python 脚本、2 个 JavaScript 附录和 1 个独立的 C++/GMP 对照程序。页首徽章对应早期工作流。各稿尚待独立数学审阅。
 
 ### 历史档案
 
+- [12 月 27–28 日的 22 篇研究稿](overview/RESEARCH_20261227_28.md)涵盖 Jacobi 特征和、SAC 条件性结果与有理提升。[复算说明](verify/independent_20261228/README.md)
 - [12 月 26 日及更早的独立研究](overview/F105_F129_INDEX.md#independent-notes)涵盖移位素因子、20 段上界及其有限证书依赖。
 - [F105–F129 研究稿与复算档案](overview/F105_F129_INDEX.md)含 F121 素数窗口和 F129 两行积分法。
 - [F1–F104 全景综述](overview/RESEARCH_OVERVIEW.md)及下方各节介绍早期算术张量几何研究。
